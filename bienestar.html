@@ -212,6 +212,18 @@ details p{padding:0 18px 16px;font-size:15.5px;color:var(--tinta-suave)}
 .testi span{font-size:13px;color:var(--tinta-suave)}
 .nota-testi{font-size:12.5px;color:var(--tinta-suave);margin-top:14px;grid-column:1/-1}
 @media(max-width:860px){.voces-grid{grid-template-columns:1fr}.video-caja{max-width:340px;margin:0 auto}.testis{grid-template-columns:1fr}}
+
+/* serie de videos YouTube */
+.serie{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.yt{background:#fff;border:1px solid var(--linea);border-radius:2px;overflow:hidden}
+.yt button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;background:#000 center/cover}
+.yt button::after{content:"";position:absolute;inset:0;margin:auto;width:62px;height:44px;border-radius:12px;background:rgba(23,35,31,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/26px no-repeat}
+.yt iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.yt p{padding:12px 14px;font-size:15px}
+.yt p b{display:block;font-family:var(--display);font-size:19px;font-weight:600;color:var(--pino)}
+.yt p span{font-size:13px;color:var(--tinta-suave)}
+@media(max-width:960px){.serie{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.serie{grid-template-columns:1fr}}
 </style>
 
 <!-- Meta Pixel -->
@@ -235,6 +247,7 @@ fbq('track','PageView');
       <a href="#diagnostico">Diagnóstico</a>
       <a href="#rutina">Rutina 30 días</a>
       <a href="#ciencia">Ciencia</a>
+      <a href="#aprende">Videos</a>
       <a href="#negocio">Ser consultor</a>
       <a href="#preguntas">Preguntas</a>
       <a class="boton boton--wa" data-wa="🌿 BIENESTAR · PREGUNTA — Hola Chelis, tengo una pregunta sobre Immunocal:">
@@ -418,6 +431,22 @@ fbq('track','PageView');
   </div>
 </section>
 
+<!-- ================= SERIE ADEI ================= -->
+<section id="aprende" style="background:var(--bruma)">
+  <div class="envoltura">
+    <p class="etiqueta">Aprende en 5 minutos</p>
+    <h2 class="titulo-seccion">El A-D-E-I del glutatión</h2>
+    <p class="sub">Una serie corta de Immunotec que explica, en palabras sencillas, las cuatro funciones principales del glutatión en tu cuerpo. Cada video dura unos 5 minutos.</p>
+    <div class="serie">
+        <div class="yt"><button data-yt="UVKfX6dGDvE" aria-label="Reproducir: A de Antioxidantes" style="background-image:url(https://i.ytimg.com/vi/UVKfX6dGDvE/hqdefault.jpg)"></button><p><b>«A» de Antioxidantes</b><span>El «antioxidante maestro» y por qué los demás dependen de él.</span></p></div>
+        <div class="yt"><button data-yt="fQIvKuOmDfA" aria-label="Reproducir: D de Desintoxicación" style="background-image:url(https://i.ytimg.com/vi/fQIvKuOmDfA/hqdefault.jpg)"></button><p><b>«D» de Desintoxicación</b><span>Cómo apoya los procesos naturales de limpieza de tus células.</span></p></div>
+        <div class="yt"><button data-yt="Z02Uz9gyh9w" aria-label="Reproducir: E de Energía" style="background-image:url(https://i.ytimg.com/vi/Z02Uz9gyh9w/hqdefault.jpg)"></button><p><b>«E» de Energía</b><span>Su papel en la energía de cada célula.</span></p></div>
+        <div class="yt"><button data-yt="wfrKViFinMc" aria-label="Reproducir: I de sistema Inmunológico" style="background-image:url(https://i.ytimg.com/vi/wfrKViFinMc/hqdefault.jpg)"></button><p><b>«I» de sistema Inmunológico</b><span>Por qué es clave para tus defensas naturales.</span></p></div>
+    </div>
+    <p class="nota-precios">Videos del canal oficial «Immunotec Español» en YouTube.</p>
+  </div>
+</section>
+
 <!-- ================= SER CONSULTOR ================= -->
 <section class="negocio" id="negocio">
   <div class="envoltura">
@@ -576,6 +605,13 @@ function mostrarResultado(){
   document.getElementById('repetir').onclick=()=>{paso=0;resp=[];mostrarPregunta();};
   if(typeof fbq==='function') fbq('trackCustom','DiagnosticoCompletado',{rutina:clave});
 }
+/* Videos de YouTube: se cargan solo al dar clic (página más rápida) */
+document.querySelectorAll('[data-yt]').forEach(b=>b.addEventListener('click',()=>{
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';
+  f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; f.title=b.getAttribute('aria-label');
+  b.replaceWith(f);
+}));
 mostrarPregunta();
 </script>
 </body>
