@@ -10,6 +10,14 @@
 <title>Chelis Torres | Psicoterapia, cursos y talleres</title>
 <meta name="description" content="Consulta psicológica individual, cursos y talleres de habilidades blandas en Zapopan, Jalisco y en línea. Escríbeme por WhatsApp.">
 
+<link rel="canonical" href="https://chelistorres.com.mx/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Chelis Torres">
+<meta property="og:title" content="Chelis Torres | Psicoterapia, cursos y talleres">
+<meta property="og:description" content="Consulta psicológica, cursos y talleres de habilidades blandas en Zapopan, Jalisco y en línea.">
+<meta property="og:url" content="https://chelistorres.com.mx/">
+<meta property="og:image" content="https://chelistorres.com.mx/fotos/portada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
@@ -353,6 +361,19 @@ form .boton{width:100%;justify-content:center}
   .entra{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* ============ BIENESTAR (Immunotec) ============ */
+.bienestar-aviso{background:var(--pino);color:#fff;padding:76px 0}
+.bienestar-aviso .envoltura{display:grid;grid-template-columns:1.4fr 1fr;gap:44px;align-items:center}
+.bienestar-aviso h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.15;margin:8px 0 14px}
+.bienestar-aviso p{opacity:.9}
+.bienestar-aviso .cita{font-family:var(--display);font-style:italic;font-size:19px;border-left:3px solid #D8AE71;padding-left:16px;margin:20px 0 0}
+.bienestar-lista{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+.bienestar-lista li{background:rgba(255,255,255,.08);padding:12px 16px;border-radius:2px;font-size:15px}
+.bienestar-lista b{color:#E6C38C}
+.boton--bienestar{background:#D8AE71;color:var(--tinta)}
+.boton--bienestar:hover{background:#E6C38C}
+@media(max-width:860px){.bienestar-aviso .envoltura{grid-template-columns:1fr}}
 </style>
 <!-- Píxel de Meta (Píxel de Jose Luis Torres) -->
 <script>
@@ -763,6 +784,26 @@ fbq('track','PageView');
   </div>
 </section>
 
+<!-- ================= BIENESTAR (Immunotec) ================= -->
+<section class="bienestar-aviso" id="bienestar">
+  <div class="envoltura">
+    <div>
+      <p class="etiqueta" style="color:#E6C38C">Mi centro de bienestar</p>
+      <h2>Bienestar celular con respaldo científico</h2>
+      <p>Además de acompañar mentes y equipos, comparto Immunocal: una proteína natural, desarrollada en la Universidad McGill, que le da a tu cuerpo lo que necesita para producir glutatión, su antioxidante más importante.</p>
+      <p class="cita">“Lo tomo desde hace 12 años. Me ha dado estabilidad en la salud para sostener la más alta productividad.”</p>
+    </div>
+    <div>
+      <ul class="bienestar-lista">
+        <li><b>Mini diagnóstico:</b> descubre en 1 minuto qué rutina va contigo.</li>
+        <li><b>Rutina de Bienestar 30 días</b> con 30% menos por suscripción.</li>
+        <li><b>Ingreso extra:</b> súmate como consultor Immunotec.</li>
+      </ul>
+      <a class="boton boton--bienestar" href="bienestar.html">Conocer mi centro de bienestar →</a>
+    </div>
+  </div>
+</section>
+
 <!-- ================= PIE ================= -->
 <footer class="pie">
   <div class="envoltura">
@@ -781,7 +822,7 @@ fbq('track','PageView');
       <a href="https://www.linkedin.com/in/jose-luis-torres-velazquez" target="_blank" rel="noopener">LinkedIn</a> ·
       <a href="https://www.youtube.com/@ChelisTorres" target="_blank" rel="noopener">YouTube</a>
     </div>
-    <p class="pie-extra">Bienestar físico: <a href="https://www.immunotec.com/es-MX/chelistorres/" target="_blank" rel="noopener">productos Immunotec</a></p>
+    <p class="pie-extra">Bienestar físico: <a href="bienestar.html">mi centro de bienestar Immunotec</a></p>
     <p class="pie-legal">La información de este sitio es orientativa y no sustituye una valoración profesional. Si estás en una situación de urgencia, marca al 911 o a la Línea de la Vida: 800 911 2000.</p>
   </div>
 </footer>
