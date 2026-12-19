@@ -261,6 +261,13 @@ a{color:inherit}
 .cat-tarjeta ul{list-style:none;font-size:15px;margin-bottom:18px;flex:1}
 .cat-tarjeta li{padding-left:18px;position:relative;margin-bottom:5px}
 .cat-tarjeta li::before{content:'—';position:absolute;left:0;color:var(--laton)}
+.cat-prog{color:var(--tinta);text-decoration:none;cursor:pointer}
+.cat-prog:hover{color:var(--pino);text-decoration:underline}
+.cat-meta{display:block;font-size:13px;color:var(--tinta-suave)}
+.cat-tarjeta li{margin-bottom:9px}
+.cat-tarjeta--conf{background:var(--pino);border-color:var(--pino);color:var(--niebla)}
+.cat-tarjeta--conf h3,.cat-tarjeta--conf .enlace-cat{color:var(--niebla)}
+.cat-tarjeta--conf .cat-meta{color:#CFE0D8}
 .enlace-cat{font-weight:700;color:var(--pino);text-decoration:none;cursor:pointer}
 .enlace-cat:hover{text-decoration:underline}
 .aliadas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
@@ -553,33 +560,38 @@ fbq('track','PageView');
     <a class="boton boton--wa" data-wa="Hola Chelis, me interesa un diagnóstico organizacional para mi empresa." style="margin-top:28px">Solicitar diagnóstico</a>
 
     <h3 class="sub-seccion">Catálogo 2026</h3>
-    <p class="bajada">Todos los programas se adaptan a tu empresa. Pide tu cotización sin compromiso.</p>
+    <p class="bajada">Todos los programas se adaptan a tu empresa. Talleres de 2 a 8 horas, cursos de 12 a 24 horas y seminarios con seguimiento; presencial, en línea en vivo o híbrido. Toca un programa para pedir su cotización.</p>
     <!-- EDITA AQUÍ: categorías y nombres de los cursos del catálogo -->
     <div class="catalogo">
       <article class="cat-tarjeta">
         <h3>Liderazgo y mandos medios</h3>
-        <ul><li>Liderando Personas</li><li>Liderazgo sin Envolturas</li><li>Liderazgo Operativo Consciente</li><li>Desarrollo Integral de Supervisores</li><li>Hacer que las Cosas Sucedan</li><li>Líder Coach</li></ul>
+        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderando Personas.">Liderando Personas</a><span class="cat-meta">Seminario · 21 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderazgo sin Envolturas.">Liderazgo sin Envolturas</a><span class="cat-meta">Curso · 12 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderazgo Operativo Consciente.">Liderazgo Operativo Consciente</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Desarrollo Integral de Supervisores.">Desarrollo Integral de Supervisores</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Hacer que las Cosas Sucedan.">Hacer que las Cosas Sucedan</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Líder Coach.">Líder Coach</a><span class="cat-meta">Taller · 4 a 6 h</span></li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en liderazgo y mandos medios para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Comunicación, conflicto y accountability</h3>
-        <ul><li>Comunicación Asertiva y Feedback</li><li>Del Conflicto al Acuerdo</li><li>Accountability: Hacerse Cargo</li></ul>
+        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Comunicación Asertiva y Feedback.">Comunicación Asertiva y Feedback</a><span class="cat-meta">Taller · 4 a 6 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Del Conflicto al Acuerdo.">Del Conflicto al Acuerdo</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Accountability: Hacerse Cargo.">Accountability: Hacerse Cargo</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Equipos de Alto Rendimiento.">Equipos de Alto Rendimiento</a><span class="cat-meta">Curso · 12 h</span></li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en comunicación, conflicto y accountability para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Inteligencia emocional y bienestar</h3>
-        <ul><li>Inteligencia Emocional en el Trabajo</li><li>Bienestar en Piso</li><li>Salud Mental en el Trabajo</li></ul>
+        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Inteligencia Emocional en el Trabajo.">Inteligencia Emocional en el Trabajo</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Bienestar en Piso.">Bienestar en Piso (NOM-035)</a><span class="cat-meta">Taller · 2.5 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Salud Mental en el Trabajo.">Salud Mental en el Trabajo</a><span class="cat-meta">Taller · 1.5 a 2 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Líder sin Desgaste.">Líder sin Desgaste</a><span class="cat-meta">Taller · 4 a 6 h</span></li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en inteligencia emocional y bienestar para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Ventas y servicio</h3>
-        <ul><li>Venta Consultiva</li><li>Ventas Telefónicas Efectivas</li><li>Calidad en el Servicio</li><li>Fuerza Comercial Imparable</li></ul>
+        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Venta Consultiva.">Venta Consultiva</a><span class="cat-meta">Curso · 12 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Ventas Telefónicas Efectivas.">Ventas Telefónicas Efectivas</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Calidad en el Servicio.">Calidad en el Servicio</a><span class="cat-meta">Curso · 12 a 16 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Fuerza Comercial Imparable.">Fuerza Comercial Imparable</a><span class="cat-meta">Seminario · 6 sesiones</span></li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en ventas y servicio para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Desarrollo humano y cambio</h3>
-        <ul><li>Trabajando con Corazón</li><li>Reinventarse</li><li>Finanzas Personales</li><li>Primeros 90 Días</li><li>Hablar en Público con Impacto</li></ul>
+        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Trabajando con Corazón.">Trabajando con Corazón</a><span class="cat-meta">Seminario · 90 días</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Reinventarse.">Reinventarse</a><span class="cat-meta">Taller · 3 a 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Finanzas Personales.">Finanzas Personales</a><span class="cat-meta">Taller · 3 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Primeros 90 Días.">Primeros 90 Días</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Hablar en Público con Impacto.">Hablar en Público con Impacto</a><span class="cat-meta">Taller · 8 h</span></li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en desarrollo humano y cambio para mi empresa.">Solicitar cotización →</a>
+      </article>
+      <article class="cat-tarjeta cat-tarjeta--conf">
+        <h3>Conferencias</h3>
+        <ul><li>Cero Excusas<span class="cat-meta">60 a 90 min</span></li><li>Reinventarse<span class="cat-meta">60 a 90 min</span></li><li>El Poder del Enfoque y la Motivación<span class="cat-meta">60 a 90 min</span></li><li>Humanification<span class="cat-meta">60 a 90 min</span></li><li>Salud Mental en el Trabajo<span class="cat-meta">60 a 90 min</span></li></ul>
+        <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de una conferencia para mi empresa.">Solicitar cotización →</a>
       </article>
     </div>
 
