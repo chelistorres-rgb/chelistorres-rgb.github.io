@@ -141,12 +141,6 @@ a{color:inherit}
   position:absolute;inset:18px -18px -18px 18px;
   border:1.5px solid var(--laton);border-radius:2px;z-index:-1;
 }
-.sin-foto{
-  position:absolute;inset:0;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;text-align:center;
-  padding:24px;color:#D8E0DA;font-size:14px;line-height:1.5;
-}
-.sin-foto strong{display:block;font-family:var(--display);font-size:19px;margin-bottom:8px;color:#fff}
 
 @media(max-width:900px){
   .portada{padding:44px 0 60px}
@@ -285,6 +279,8 @@ a{color:inherit}
 .materiales{padding:84px 0;background:var(--niebla)}
 .materiales .envoltura{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 @media(max-width:900px){.materiales .envoltura{grid-template-columns:1fr;gap:32px}.materiales{padding:60px 0}}
+.programa-nuevo{margin-top:22px;padding:14px 18px;border-left:3px solid var(--laton);background:var(--bruma);font-size:15.5px;line-height:1.5}
+.programa-nuevo b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave);margin-bottom:4px}
 @media(max-width:560px){.shorts{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto}}
 
 
@@ -438,10 +434,6 @@ fbq('track','PageView');
 
     <div class="retrato entra">
       <figure>
-        <div class="sin-foto">
-          <strong>Aquí va tu foto</strong>
-          Guarda tu fotografía en la misma carpeta con el nombre <b>foto.jpg</b> y aparecerá sola.
-        </div>
         <!-- EDITA AQUÍ: tu fotografía -->
         <img src="fotos/portada.jpg" alt="Retrato de Chelis Torres" onerror="this.remove()">
       </figure>
@@ -652,35 +644,24 @@ fbq('track','PageView');
     <div>
       <p class="etiqueta">Material gratuito</p>
       <h2 class="titulo-seccion">Llévate el PDF del programa</h2>
-      <p class="bajada">Cada semana preparo una guía práctica del tema que hablamos al aire. Elige la que te interese, escribe tu nombre y te la envío por WhatsApp.</p>
+      <p class="bajada">Cada semana preparo una guía práctica del tema que hablamos al aire. Elige la que te interese, escribe tu nombre y tu número, y te la envío por WhatsApp.</p>
+      <p class="programa-nuevo" id="programa-nuevo" hidden></p>
     </div>
     <form id="form-pdf">
       <div class="campo">
         <label for="pdf-tema">¿Qué guía quieres recibir?</label>
+        <!-- La lista sale sola del archivo programas.txt. No la edites aquí. -->
         <select id="pdf-tema" name="pdf-tema">
-          <!-- EDITA AQUÍ: agrega o quita temas, uno por línea -->
-          <option>El diciembre de los demás: la trampa de la comparación en redes</option>
-          <option>Hablar de dinero en diciembre sin pelear</option>
-          <option>Cierre de año sin burnout</option>
-          <option>Del regaño al plan: 20 minutos que cambian a tu equipo</option>
-          <option>Tengo que poder con todo… ¿o no?</option>
-          <option>El «no» que salva tu trabajo</option>
-          <option>El miedo bien administrado no muerde</option>
-          <option>Kit de herramientas emocionales</option>
-          <option>Cuando el adolescente no quiere ir a la escuela</option>
-          <option>Manual de la calma</option>
-          <option>Reconocimiento en la empresa</option>
-          <option>Vencer la renuncia temprana</option>
-          <option>Radio pasillo: el rumor y el vacío de información</option>
-          <option>El jefe que grita no lidera</option>
-          <option>Manual de comunicación asertiva</option>
-          <option>Guía breve para resolver conflictos</option>
-          <option>Pensamientos trampa: distorsiones cognitivas</option>
+          <option>La guía del programa más reciente</option>
         </select>
       </div>
       <div class="campo">
         <label for="pdf-nombre">¿Cómo te llamas?</label>
         <input type="text" id="pdf-nombre" required autocomplete="name" placeholder="Tu nombre">
+      </div>
+      <div class="campo">
+        <label for="pdf-numero">Tu número de WhatsApp</label>
+        <input type="tel" id="pdf-numero" required autocomplete="tel" inputmode="tel" placeholder="10 dígitos, por ejemplo 33 1234 5678" pattern="[0-9 +\-\(\)]{10,20}" title="Escribe tu número a 10 dígitos">
       </div>
       <button type="submit" class="boton boton--wa">Recibir el PDF por WhatsApp</button>
       <p class="aviso-form">Se abrirá tu WhatsApp con el mensaje ya escrito. Solo le das enviar.</p>
@@ -940,14 +921,68 @@ if (formulario) {
   });
 }
 
-// Formulario de PDF gratuito
+// Lista de guías: se lee del archivo programas.txt (lo más reciente arriba)
+const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+function leerFecha(txt) {
+  const m = (txt || '').trim().match(/^(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{2,4})$/);
+  if (!m) return null;
+  let anio = +m[3]; if (anio < 100) anio += 2000;
+  const f = new Date(anio, +m[2] - 1, +m[1]);
+  return isNaN(f) ? null : f;
+}
+fetch('programas.txt', { cache: 'no-cache' })
+  .then(r => r.ok ? r.text() : Promise.reject())
+  .then(txt => {
+    const lista = [];
+    txt.split(/\r?\n/).forEach((linea, orden) => {
+      linea = linea.trim();
+      if (!linea || linea.startsWith('#')) return;
+      let fecha = null, titulo = linea;
+      const partes = linea.split('|');
+      if (partes.length > 1) {
+        fecha = leerFecha(partes[0]);
+        titulo = partes.slice(1).join('|').trim();
+        if (!fecha) titulo = linea.replace(/\|/g, ' ').trim();
+      }
+      if (titulo) lista.push({ titulo, fecha, orden });
+    });
+    if (!lista.length) return;
+    // Primero los que tienen fecha (del más nuevo al más viejo), luego los demás en su orden
+    lista.sort((a, b) => {
+      if (a.fecha && b.fecha) return b.fecha - a.fecha || a.orden - b.orden;
+      if (a.fecha) return -1;
+      if (b.fecha) return 1;
+      return a.orden - b.orden;
+    });
+    const sel = document.getElementById('pdf-tema');
+    sel.innerHTML = '';
+    lista.forEach(p => {
+      const o = document.createElement('option');
+      o.textContent = p.titulo;
+      o.value = p.titulo;
+      sel.append(o);
+    });
+    sel.selectedIndex = 0;
+    const nuevo = lista[0];
+    const aviso = document.getElementById('programa-nuevo');
+    if (aviso && nuevo.fecha) {
+      const b = document.createElement('b');
+      b.textContent = 'Programa del ' + nuevo.fecha.getDate() + ' de ' + MESES[nuevo.fecha.getMonth()];
+      aviso.append(b, document.createTextNode('«' + nuevo.titulo + '»'));
+      aviso.hidden = false;
+    }
+  })
+  .catch(() => {});
+
+// Formulario de PDF gratuito: pide nombre y número y abre WhatsApp
 const formPdf = document.getElementById('form-pdf');
 if (formPdf) {
   formPdf.addEventListener('submit', e => {
     e.preventDefault();
     const n = document.getElementById('pdf-nombre').value.trim();
+    const numero = document.getElementById('pdf-numero').value.trim();
     const t = document.getElementById('pdf-tema').value;
-    const texto = 'Hola Chelis, soy ' + n + '. Te escuché en Emociones al aire y me gustaría recibir el PDF: «' + t + '».';
+    const texto = 'Hola Chelis, soy ' + n + ' (mi número es ' + numero + '). Te escuché en Emociones al aire y me gustaría recibir el PDF: «' + t + '».';
     window.open('https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
   });
 }
