@@ -144,12 +144,6 @@ a{color:inherit}
   position:absolute;inset:18px -18px -18px 18px;
   border:1.5px solid var(--laton);border-radius:2px;z-index:-1;
 }
-.sin-foto{
-  position:absolute;inset:0;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;text-align:center;
-  padding:24px;color:#D8E0DA;font-size:14px;line-height:1.5;
-}
-.sin-foto strong{display:block;font-family:var(--display);font-size:19px;margin-bottom:8px;color:#fff}
 
 @media(max-width:900px){
   .portada{padding:44px 0 60px}
@@ -378,26 +372,6 @@ form .boton{width:100%;justify-content:center}
 .boton--bienestar:hover{background:#E6C38C}
 @media(max-width:860px){.bienestar-aviso .envoltura{grid-template-columns:1fr}}
 
-/* ============ KIT LÍDER COACH GROW ============ */
-.kit{padding:84px 0;background:var(--bruma);border-top:1px solid var(--linea)}
-.kit .envoltura{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
-.kit-lista{list-style:none;margin-top:28px;border-top:1px solid var(--linea)}
-.kit-lista li{padding:13px 0;border-bottom:1px solid var(--linea);font-size:16px}
-.kit-lista span{display:block;font-size:15px;color:var(--tinta-suave)}
-.kit-compra{background:#fff;border:1px solid var(--linea);border-top:3px solid var(--laton);border-radius:2px;padding:32px 30px}
-.kit-compra h3{font-family:var(--display);font-weight:600;font-size:24px;line-height:1.2}
-.kit-precio{font-family:var(--display);font-size:50px;line-height:1;color:var(--pino);margin:16px 0 22px}
-.kit-precio small{font-family:var(--texto);font-size:15px;color:var(--tinta-suave)}
-.kit-compra .boton{width:100%;justify-content:center;text-align:center}
-.boton--comprar{background:var(--pino);color:#fff}
-.boton--comprar:hover{background:#1f4036}
-.kit-seguro{font-size:14px;color:var(--tinta-suave);margin-top:10px;text-align:center}
-.kit-entrega{margin:24px 0 20px;padding-top:20px;border-top:1px solid var(--linea)}
-.kit-entrega ol{padding-left:20px;margin-top:8px;font-size:15.5px}
-.kit-entrega li{margin-bottom:7px}
-@media(max-width:900px){.kit{padding:60px 0}.kit .envoltura{grid-template-columns:1fr;gap:36px}}
-@media(max-width:560px){.kit-compra{padding:26px 20px}}
-
 /* ============ LEMA Y RUTAS (etapa 1) ============ */
 .lema{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--tinta);margin:10px 0 0;max-width:34ch}
 .lema + .pregunta-caja{min-height:190px;margin-top:8px}
@@ -450,8 +424,7 @@ fbq('track','PageView');
     <nav class="menu">
       <a href="#servicios">Servicios</a>
       <a href="#perfil">Quién te acompaña</a>
-      <a href="#empresas">Empresas</a>
-      <a href="#kit-grow">Kit GROW</a>
+      <a href="empresas.html">Empresas</a>
       <a href="#radio">Radio</a>
       <a href="#materiales">PDF gratis</a>
       <a href="#equipo">Equipo</a>
@@ -504,7 +477,7 @@ fbq('track','PageView');
       <p>Cuatro formas de trabajar juntos. Elige la que responde a lo que hoy necesitas.</p>
     </div>
     <div class="rutas-grid">
-      <a class="tr" href="#empresas">
+      <a class="tr" href="empresas.html">
         <div class="tr-foto"><img src="fotos/accion-5.jpg" alt="" loading="lazy"><span class="tr-num"><i>01</i>Empresas</span></div>
         <div class="tr-cuerpo"><h3>Transformar mi organización</h3><p>Diagnóstico organizacional, capacitación, liderazgo y conferencias a la medida de tu equipo.</p><span class="tr-cta">Ver programas <span>→</span></span></div>
       </a>
@@ -632,7 +605,7 @@ fbq('track','PageView');
       <li><strong>Programa a la medida</strong><span>Talleres prácticos, presenciales o en línea, armados con base en el diagnóstico.</span></li>
       <li><strong>Seguimiento</strong><span>Planes de acción 30-60-90 para que el cambio se note en el día a día.</span></li>
     </ol>
-    <a class="boton boton--wa" data-wa="Hola Chelis, me interesa un diagnóstico organizacional para mi empresa." style="margin-top:28px">Solicitar diagnóstico</a>
+    <a class="boton boton--wa" data-wa="Hola Chelis, me interesa un diagnóstico organizacional para mi empresa." style="margin-top:28px">Solicitar diagnóstico</a> <a class="boton boton--linea" href="empresas.html" style="margin-top:28px">Ver programas y diagnósticos →</a>
 
     <h3 class="sub-seccion">Catálogo 2026</h3>
     <p class="bajada">Todos los programas se adaptan a tu empresa. Pide tu cotización sin compromiso.</p>
@@ -645,12 +618,12 @@ fbq('track','PageView');
       </article>
       <article class="cat-tarjeta">
         <h3>Comunicación, conflicto y accountability</h3>
-        <ul><li>Comunicación Asertiva y Feedback</li><li>Del Conflicto al Acuerdo</li><li>Accountability: Hacerse Cargo</li></ul>
+        <ul><li>Comunicación Asertiva y Feedback</li><li>Del Conflicto al Acuerdo</li><li>Accountability: Hacerse Cargo</li><li>Equipos de Alto Rendimiento</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en comunicación, conflicto y accountability para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Inteligencia emocional y bienestar</h3>
-        <ul><li>Inteligencia Emocional en el Trabajo</li><li>Bienestar en Piso</li><li>Salud Mental en el Trabajo</li></ul>
+        <ul><li>Inteligencia Emocional en el Trabajo</li><li>Bienestar en Piso</li><li>Salud Mental en el Trabajo</li><li>Líder sin Desgaste</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en inteligencia emocional y bienestar para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
@@ -665,6 +638,8 @@ fbq('track','PageView');
       </article>
     </div>
 
+    <p style="margin-top:22px"><a class="enlace-cat" href="empresas.html#catalogo">Ver el detalle de los 23 programas: duración, formato y resultados →</a></p>
+
     <h3 class="sub-seccion">Empresas asociadas</h3>
     <div class="aliadas">
       <div class="aliada">
@@ -675,41 +650,6 @@ fbq('track','PageView');
         <img src="fotos/strathegos.png" alt="Strathegos · Liderazgo integral" loading="lazy">
         <p><strong>Strathegos</strong> · Formalización organizacional para pequeñas y medianas empresas: estructura, procesos y gestión de personas.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= KIT LÍDER COACH GROW (venta) ================= -->
-<section class="kit" id="kit-grow">
-  <div class="envoltura">
-    <div>
-      <p class="etiqueta">Para quien dirige personas</p>
-      <h2 class="titulo-seccion">Kit Líder Coach GROW</h2>
-      <p class="bajada">Una guía práctica en PDF, de 20 páginas, para tener conversaciones en las que tu equipo piensa, decide y se compromete. No necesitas experiencia previa en coaching.</p>
-      <!-- EDITA AQUÍ: lo que incluye el Kit -->
-      <ul class="kit-lista">
-        <li><strong>Guía del modelo GROW paso a paso</strong><span>Meta, realidad, opciones y voluntad, con ejemplos y preguntas.</span></li>
-        <li><strong>Guion de conversación de 20 minutos</strong><span>Qué hacer y qué decir, minuto a minuto, con un ejemplo completo.</span></li>
-        <li><strong>Errores comunes del líder coach</strong><span>Ocho tropiezos y qué hacer en su lugar.</span></li>
-        <li><strong>7 formatos para imprimir</strong><span>Autodiagnóstico, meta SMART, hoja de conversación, matriz de opciones, plan de acción, seguimiento de 4 semanas y banco de 40 preguntas poderosas.</span></li>
-      </ul>
-    </div>
-
-    <div class="kit-compra">
-      <h3>Licencia individual</h3>
-      <!-- EDITA AQUÍ: precio y enlace de pago (si cambias el precio, cámbialo también en Mercado Pago) -->
-      <p class="kit-precio">$490 <small>MXN · pago único</small></p>
-      <a class="boton boton--comprar" href="https://mpago.la/1esnqcP" target="_blank" rel="noopener">Comprar el Kit</a>
-      <p class="kit-seguro">Pagas en Mercado Pago, con tarjeta y otros medios.</p>
-      <div class="kit-entrega">
-        <strong>Cómo recibes tu Kit</strong>
-        <ol>
-          <li>Haz tu pago y guarda el comprobante.</li>
-          <li>Mándamelo por WhatsApp junto con tu correo.</li>
-          <li>Te envío el PDF a ese correo el mismo día, de lunes a sábado.</li>
-        </ol>
-      </div>
-      <a class="boton boton--linea" data-wa="Hola Chelis, ya pagué el Kit Líder Coach GROW. Te mando mi comprobante. Mi correo es: ">Ya pagué, enviar comprobante</a>
     </div>
   </div>
 </section>
