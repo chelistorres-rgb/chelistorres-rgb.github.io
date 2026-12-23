@@ -378,6 +378,26 @@ form .boton{width:100%;justify-content:center}
 .boton--bienestar:hover{background:#E6C38C}
 @media(max-width:860px){.bienestar-aviso .envoltura{grid-template-columns:1fr}}
 
+/* ============ KIT LÍDER COACH GROW ============ */
+.kit{padding:84px 0;background:var(--bruma);border-top:1px solid var(--linea)}
+.kit .envoltura{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.kit-lista{list-style:none;margin-top:28px;border-top:1px solid var(--linea)}
+.kit-lista li{padding:13px 0;border-bottom:1px solid var(--linea);font-size:16px}
+.kit-lista span{display:block;font-size:15px;color:var(--tinta-suave)}
+.kit-compra{background:#fff;border:1px solid var(--linea);border-top:3px solid var(--laton);border-radius:2px;padding:32px 30px}
+.kit-compra h3{font-family:var(--display);font-weight:600;font-size:24px;line-height:1.2}
+.kit-precio{font-family:var(--display);font-size:50px;line-height:1;color:var(--pino);margin:16px 0 22px}
+.kit-precio small{font-family:var(--texto);font-size:15px;color:var(--tinta-suave)}
+.kit-compra .boton{width:100%;justify-content:center;text-align:center}
+.boton--comprar{background:var(--pino);color:#fff}
+.boton--comprar:hover{background:#1f4036}
+.kit-seguro{font-size:14px;color:var(--tinta-suave);margin-top:10px;text-align:center}
+.kit-entrega{margin:24px 0 20px;padding-top:20px;border-top:1px solid var(--linea)}
+.kit-entrega ol{padding-left:20px;margin-top:8px;font-size:15.5px}
+.kit-entrega li{margin-bottom:7px}
+@media(max-width:900px){.kit{padding:60px 0}.kit .envoltura{grid-template-columns:1fr;gap:36px}}
+@media(max-width:560px){.kit-compra{padding:26px 20px}}
+
 /* ============ LEMA Y RUTAS (etapa 1) ============ */
 .lema{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--tinta);margin:10px 0 0;max-width:34ch}
 .lema + .pregunta-caja{min-height:190px;margin-top:8px}
@@ -431,6 +451,7 @@ fbq('track','PageView');
       <a href="#servicios">Servicios</a>
       <a href="#perfil">Quién te acompaña</a>
       <a href="#empresas">Empresas</a>
+      <a href="#kit-grow">Kit GROW</a>
       <a href="#radio">Radio</a>
       <a href="#materiales">PDF gratis</a>
       <a href="#equipo">Equipo</a>
@@ -654,6 +675,41 @@ fbq('track','PageView');
         <img src="fotos/strathegos.png" alt="Strathegos · Liderazgo integral" loading="lazy">
         <p><strong>Strathegos</strong> · Formalización organizacional para pequeñas y medianas empresas: estructura, procesos y gestión de personas.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KIT LÍDER COACH GROW (venta) ================= -->
+<section class="kit" id="kit-grow">
+  <div class="envoltura">
+    <div>
+      <p class="etiqueta">Para quien dirige personas</p>
+      <h2 class="titulo-seccion">Kit Líder Coach GROW</h2>
+      <p class="bajada">Una guía práctica en PDF, de 20 páginas, para tener conversaciones en las que tu equipo piensa, decide y se compromete. No necesitas experiencia previa en coaching.</p>
+      <!-- EDITA AQUÍ: lo que incluye el Kit -->
+      <ul class="kit-lista">
+        <li><strong>Guía del modelo GROW paso a paso</strong><span>Meta, realidad, opciones y voluntad, con ejemplos y preguntas.</span></li>
+        <li><strong>Guion de conversación de 20 minutos</strong><span>Qué hacer y qué decir, minuto a minuto, con un ejemplo completo.</span></li>
+        <li><strong>Errores comunes del líder coach</strong><span>Ocho tropiezos y qué hacer en su lugar.</span></li>
+        <li><strong>7 formatos para imprimir</strong><span>Autodiagnóstico, meta SMART, hoja de conversación, matriz de opciones, plan de acción, seguimiento de 4 semanas y banco de 40 preguntas poderosas.</span></li>
+      </ul>
+    </div>
+
+    <div class="kit-compra">
+      <h3>Licencia individual</h3>
+      <!-- EDITA AQUÍ: precio y enlace de pago (si cambias el precio, cámbialo también en Mercado Pago) -->
+      <p class="kit-precio">$490 <small>MXN · pago único</small></p>
+      <a class="boton boton--comprar" href="https://mpago.la/1esnqcP" target="_blank" rel="noopener">Comprar el Kit</a>
+      <p class="kit-seguro">Pagas en Mercado Pago, con tarjeta y otros medios.</p>
+      <div class="kit-entrega">
+        <strong>Cómo recibes tu Kit</strong>
+        <ol>
+          <li>Haz tu pago y guarda el comprobante.</li>
+          <li>Mándamelo por WhatsApp junto con tu correo.</li>
+          <li>Te envío el PDF a ese correo el mismo día, de lunes a sábado.</li>
+        </ol>
+      </div>
+      <a class="boton boton--linea" data-wa="Hola Chelis, ya pagué el Kit Líder Coach GROW. Te mando mi comprobante. Mi correo es: ">Ya pagué, enviar comprobante</a>
     </div>
   </div>
 </section>
