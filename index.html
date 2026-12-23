@@ -141,6 +141,12 @@ a{color:inherit}
   position:absolute;inset:18px -18px -18px 18px;
   border:1.5px solid var(--laton);border-radius:2px;z-index:-1;
 }
+.sin-foto{
+  position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;
+  padding:24px;color:#D8E0DA;font-size:14px;line-height:1.5;
+}
+.sin-foto strong{display:block;font-family:var(--display);font-size:19px;margin-bottom:8px;color:#fff}
 
 @media(max-width:900px){
   .portada{padding:44px 0 60px}
@@ -255,13 +261,6 @@ a{color:inherit}
 .cat-tarjeta ul{list-style:none;font-size:15px;margin-bottom:18px;flex:1}
 .cat-tarjeta li{padding-left:18px;position:relative;margin-bottom:5px}
 .cat-tarjeta li::before{content:'—';position:absolute;left:0;color:var(--laton)}
-.cat-prog{color:var(--tinta);text-decoration:none;cursor:pointer}
-.cat-prog:hover{color:var(--pino);text-decoration:underline}
-.cat-meta{display:block;font-size:13px;color:var(--tinta-suave)}
-.cat-tarjeta li{margin-bottom:9px}
-.cat-tarjeta--conf{background:var(--pino);border-color:var(--pino);color:var(--niebla)}
-.cat-tarjeta--conf h3,.cat-tarjeta--conf .enlace-cat{color:var(--niebla)}
-.cat-tarjeta--conf .cat-meta{color:#CFE0D8}
 .enlace-cat{font-weight:700;color:var(--pino);text-decoration:none;cursor:pointer}
 .enlace-cat:hover{text-decoration:underline}
 .aliadas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
@@ -279,8 +278,6 @@ a{color:inherit}
 .materiales{padding:84px 0;background:var(--niebla)}
 .materiales .envoltura{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 @media(max-width:900px){.materiales .envoltura{grid-template-columns:1fr;gap:32px}.materiales{padding:60px 0}}
-.programa-nuevo{margin-top:22px;padding:14px 18px;border-left:3px solid var(--laton);background:var(--bruma);font-size:15.5px;line-height:1.5}
-.programa-nuevo b{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave);margin-bottom:4px}
 @media(max-width:560px){.shorts{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto}}
 
 
@@ -377,6 +374,24 @@ form .boton{width:100%;justify-content:center}
 .boton--bienestar{background:#D8AE71;color:var(--tinta)}
 .boton--bienestar:hover{background:#E6C38C}
 @media(max-width:860px){.bienestar-aviso .envoltura{grid-template-columns:1fr}}
+
+/* ============ LEMA Y RUTAS (etapa 1) ============ */
+.lema{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--tinta);margin:10px 0 0;max-width:34ch}
+.lema + .pregunta-caja{min-height:190px;margin-top:8px}
+.rutas{padding:10px 0 70px}
+.rutas h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,36px);margin:6px 0 22px}
+.rutas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ruta{display:flex;flex-direction:column;gap:8px;background:var(--bruma);border:1px solid var(--linea);border-top:4px solid var(--pino);padding:24px 22px;text-decoration:none;color:var(--tinta);border-radius:2px;transition:transform .18s ease,border-color .18s ease}
+.ruta:hover{transform:translateY(-3px);border-color:var(--pino)}
+.ruta .ico{font-size:26px}
+.ruta h3{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2}
+.ruta p{font-size:15px;color:var(--tinta-suave);flex:1}
+.ruta b{font-size:15px;color:var(--pino)}
+.ruta--bienestar{border-top-color:var(--laton)}
+.firma-lema{font-family:var(--display);font-style:italic;color:var(--tinta-suave);margin-top:18px;font-size:18px}
+@media(max-width:980px){.rutas-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rutas-grid{grid-template-columns:1fr}}
+.pie-legal a{color:inherit}
 </style>
 <!-- Píxel de Meta (Píxel de Jose Luis Torres) -->
 <script>
@@ -418,11 +433,13 @@ fbq('track','PageView');
   <div class="envoltura">
     <div>
       <p class="etiqueta entra">Zapopan, Jalisco · También en línea</p>
+      <!-- EDITA AQUÍ: tu lema -->
+      <h1 class="lema entra">Desarrollamos personas, transformamos organizaciones.</h1>
       <div class="pregunta-caja entra">
         <!-- Las preguntas se cambian abajo, en la sección CONFIGURACIÓN -->
-        <h1 class="pregunta" id="pregunta">¿Por qué me cuesta tanto poner límites?</h1>
+        <p class="pregunta" id="pregunta">¿Por qué me cuesta tanto poner límites?</p>
       </div>
-      <p class="entrada entra">Así empieza casi todo: con una pregunta que llevas tiempo cargando. Acompaño a personas y a equipos de trabajo a ponerle nombre a lo que sienten y a hacer algo distinto con ello.</p>
+      <p class="entrada entra">Así empieza casi todo: con una pregunta que llevas tiempo cargando. Acompaño a personas, líderes y equipos de trabajo a ponerle nombre a lo que sienten y a hacer algo distinto con ello: en lo personal, en la empresa y en su bienestar.</p>
       <div class="acciones entra">
         <a class="boton boton--wa" data-wa="Hola José Luis, vi tu página y quiero contarte lo que me está pasando.">
           <svg class="icono-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-1.13.07-1.83-.11-.42-.11-.96-.29-1.66-.59-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.01.9 2.16.07.14.12.31.02.5-.09.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.75 1.23 1.6 1.99 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
@@ -434,11 +451,30 @@ fbq('track','PageView');
 
     <div class="retrato entra">
       <figure>
+        <div class="sin-foto">
+          <strong>Aquí va tu foto</strong>
+          Guarda tu fotografía en la misma carpeta con el nombre <b>foto.jpg</b> y aparecerá sola.
+        </div>
         <!-- EDITA AQUÍ: tu fotografía -->
         <img src="fotos/portada.jpg" alt="Retrato de Chelis Torres" onerror="this.remove()">
       </figure>
       <div class="marco"></div>
     </div>
+  </div>
+</section>
+
+<!-- ================= RUTAS: ¿CÓMO PODEMOS ACOMPAÑARTE? ================= -->
+<section class="rutas" id="rutas">
+  <div class="envoltura">
+    <p class="etiqueta">Elige tu camino</p>
+    <h2>¿Cómo podemos acompañarte?</h2>
+    <div class="rutas-grid">
+      <a class="ruta" href="#empresas"><span class="ico">🏢</span><h3>Quiero transformar mi empresa</h3><p>Diagnóstico organizacional, capacitación, liderazgo y conferencias a la medida.</p><b>Ver programas para empresas →</b></a>
+      <a class="ruta" href="#servicios"><span class="ico">🧠</span><h3>Busco atención psicológica</h3><p>Terapia cognitivo-conductual, presencial en Zapopan o en línea, con el equipo de la Clínica Equilibra Mente.</p><b>Conocer la atención →</b></a>
+      <a class="ruta" href="#materiales"><span class="ico">📚</span><h3>Quiero aprender y crecer</h3><p>Cursos, talleres, guías gratuitas en PDF y los programas de «Emociones al aire».</p><b>Ver recursos →</b></a>
+      <a class="ruta ruta--bienestar" href="bienestar.html"><span class="ico">🌿</span><h3>Quiero cuidar mi bienestar</h3><p>Rutina de Bienestar 30 días e Immunocal, con respaldo científico.</p><b>Ir a mi centro de bienestar →</b></a>
+    </div>
+    <p class="firma-lema">Porque mejores personas hacen mejores empresas.</p>
   </div>
 </section>
 
@@ -552,38 +588,33 @@ fbq('track','PageView');
     <a class="boton boton--wa" data-wa="Hola Chelis, me interesa un diagnóstico organizacional para mi empresa." style="margin-top:28px">Solicitar diagnóstico</a>
 
     <h3 class="sub-seccion">Catálogo 2026</h3>
-    <p class="bajada">Todos los programas se adaptan a tu empresa. Talleres de 2 a 8 horas, cursos de 12 a 24 horas y seminarios con seguimiento; presencial, en línea en vivo o híbrido. Toca un programa para pedir su cotización.</p>
+    <p class="bajada">Todos los programas se adaptan a tu empresa. Pide tu cotización sin compromiso.</p>
     <!-- EDITA AQUÍ: categorías y nombres de los cursos del catálogo -->
     <div class="catalogo">
       <article class="cat-tarjeta">
         <h3>Liderazgo y mandos medios</h3>
-        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderando Personas.">Liderando Personas</a><span class="cat-meta">Seminario · 21 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderazgo sin Envolturas.">Liderazgo sin Envolturas</a><span class="cat-meta">Curso · 12 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Liderazgo Operativo Consciente.">Liderazgo Operativo Consciente</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Desarrollo Integral de Supervisores.">Desarrollo Integral de Supervisores</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Hacer que las Cosas Sucedan.">Hacer que las Cosas Sucedan</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Líder Coach.">Líder Coach</a><span class="cat-meta">Taller · 4 a 6 h</span></li></ul>
+        <ul><li>Liderando Personas</li><li>Liderazgo sin Envolturas</li><li>Liderazgo Operativo Consciente</li><li>Desarrollo Integral de Supervisores</li><li>Hacer que las Cosas Sucedan</li><li>Líder Coach</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en liderazgo y mandos medios para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Comunicación, conflicto y accountability</h3>
-        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Comunicación Asertiva y Feedback.">Comunicación Asertiva y Feedback</a><span class="cat-meta">Taller · 4 a 6 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Del Conflicto al Acuerdo.">Del Conflicto al Acuerdo</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Accountability: Hacerse Cargo.">Accountability: Hacerse Cargo</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Equipos de Alto Rendimiento.">Equipos de Alto Rendimiento</a><span class="cat-meta">Curso · 12 h</span></li></ul>
+        <ul><li>Comunicación Asertiva y Feedback</li><li>Del Conflicto al Acuerdo</li><li>Accountability: Hacerse Cargo</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en comunicación, conflicto y accountability para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Inteligencia emocional y bienestar</h3>
-        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Inteligencia Emocional en el Trabajo.">Inteligencia Emocional en el Trabajo</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Bienestar en Piso.">Bienestar en Piso (NOM-035)</a><span class="cat-meta">Taller · 2.5 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Salud Mental en el Trabajo.">Salud Mental en el Trabajo</a><span class="cat-meta">Taller · 1.5 a 2 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Líder sin Desgaste.">Líder sin Desgaste</a><span class="cat-meta">Taller · 4 a 6 h</span></li></ul>
+        <ul><li>Inteligencia Emocional en el Trabajo</li><li>Bienestar en Piso</li><li>Salud Mental en el Trabajo</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en inteligencia emocional y bienestar para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Ventas y servicio</h3>
-        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Venta Consultiva.">Venta Consultiva</a><span class="cat-meta">Curso · 12 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Ventas Telefónicas Efectivas.">Ventas Telefónicas Efectivas</a><span class="cat-meta">Taller · 8 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Calidad en el Servicio.">Calidad en el Servicio</a><span class="cat-meta">Curso · 12 a 16 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Fuerza Comercial Imparable.">Fuerza Comercial Imparable</a><span class="cat-meta">Seminario · 6 sesiones</span></li></ul>
+        <ul><li>Venta Consultiva</li><li>Ventas Telefónicas Efectivas</li><li>Calidad en el Servicio</li><li>Fuerza Comercial Imparable</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en ventas y servicio para mi empresa.">Solicitar cotización →</a>
       </article>
       <article class="cat-tarjeta">
         <h3>Desarrollo humano y cambio</h3>
-        <ul><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Trabajando con Corazón.">Trabajando con Corazón</a><span class="cat-meta">Seminario · 90 días</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Reinventarse.">Reinventarse</a><span class="cat-meta">Taller · 3 a 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Finanzas Personales.">Finanzas Personales</a><span class="cat-meta">Taller · 3 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Primeros 90 Días.">Primeros 90 Días</a><span class="cat-meta">Taller · 4 h</span></li><li><a class="cat-prog" data-wa="Hola Chelis, quiero una cotización de: Hablar en Público con Impacto.">Hablar en Público con Impacto</a><span class="cat-meta">Taller · 8 h</span></li></ul>
+        <ul><li>Trabajando con Corazón</li><li>Reinventarse</li><li>Finanzas Personales</li><li>Primeros 90 Días</li><li>Hablar en Público con Impacto</li></ul>
         <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de capacitación en desarrollo humano y cambio para mi empresa.">Solicitar cotización →</a>
-      </article>
-      <article class="cat-tarjeta cat-tarjeta--conf">
-        <h3>Conferencias</h3>
-        <ul><li>Cero Excusas<span class="cat-meta">60 a 90 min</span></li><li>Reinventarse<span class="cat-meta">60 a 90 min</span></li><li>El Poder del Enfoque y la Motivación<span class="cat-meta">60 a 90 min</span></li><li>Humanification<span class="cat-meta">60 a 90 min</span></li><li>Salud Mental en el Trabajo<span class="cat-meta">60 a 90 min</span></li></ul>
-        <a class="enlace-cat" data-wa="Hola Chelis, quiero una cotización de una conferencia para mi empresa.">Solicitar cotización →</a>
       </article>
     </div>
 
@@ -644,24 +675,35 @@ fbq('track','PageView');
     <div>
       <p class="etiqueta">Material gratuito</p>
       <h2 class="titulo-seccion">Llévate el PDF del programa</h2>
-      <p class="bajada">Cada semana preparo una guía práctica del tema que hablamos al aire. Elige la que te interese, escribe tu nombre y tu número, y te la envío por WhatsApp.</p>
-      <p class="programa-nuevo" id="programa-nuevo" hidden></p>
+      <p class="bajada">Cada semana preparo una guía práctica del tema que hablamos al aire. Elige la que te interese, escribe tu nombre y te la envío por WhatsApp.</p>
     </div>
     <form id="form-pdf">
       <div class="campo">
         <label for="pdf-tema">¿Qué guía quieres recibir?</label>
-        <!-- La lista sale sola del archivo programas.txt. No la edites aquí. -->
         <select id="pdf-tema" name="pdf-tema">
-          <option>La guía del programa más reciente</option>
+          <!-- EDITA AQUÍ: agrega o quita temas, uno por línea -->
+          <option>El diciembre de los demás: la trampa de la comparación en redes</option>
+          <option>Hablar de dinero en diciembre sin pelear</option>
+          <option>Cierre de año sin burnout</option>
+          <option>Del regaño al plan: 20 minutos que cambian a tu equipo</option>
+          <option>Tengo que poder con todo… ¿o no?</option>
+          <option>El «no» que salva tu trabajo</option>
+          <option>El miedo bien administrado no muerde</option>
+          <option>Kit de herramientas emocionales</option>
+          <option>Cuando el adolescente no quiere ir a la escuela</option>
+          <option>Manual de la calma</option>
+          <option>Reconocimiento en la empresa</option>
+          <option>Vencer la renuncia temprana</option>
+          <option>Radio pasillo: el rumor y el vacío de información</option>
+          <option>El jefe que grita no lidera</option>
+          <option>Manual de comunicación asertiva</option>
+          <option>Guía breve para resolver conflictos</option>
+          <option>Pensamientos trampa: distorsiones cognitivas</option>
         </select>
       </div>
       <div class="campo">
         <label for="pdf-nombre">¿Cómo te llamas?</label>
         <input type="text" id="pdf-nombre" required autocomplete="name" placeholder="Tu nombre">
-      </div>
-      <div class="campo">
-        <label for="pdf-numero">Tu número de WhatsApp</label>
-        <input type="tel" id="pdf-numero" required autocomplete="tel" inputmode="tel" placeholder="10 dígitos, por ejemplo 33 1234 5678" pattern="[0-9 +\-\(\)]{10,20}" title="Escribe tu número a 10 dígitos">
       </div>
       <button type="submit" class="boton boton--wa">Recibir el PDF por WhatsApp</button>
       <p class="aviso-form">Se abrirá tu WhatsApp con el mensaje ya escrito. Solo le das enviar.</p>
@@ -789,7 +831,7 @@ fbq('track','PageView');
     <div>
       <ul class="bienestar-lista">
         <li><b>Mini diagnóstico:</b> descubre en 1 minuto qué rutina va contigo.</li>
-        <li><b>Rutina de Bienestar 30 días</b> con 25% menos por suscripción.</li>
+        <li><b>Rutina de Bienestar 30 días</b> con 30% menos por suscripción.</li>
         <li><b>Ingreso extra:</b> súmate como consultor Immunotec.</li>
       </ul>
       <a class="boton boton--bienestar" href="bienestar.html">Conocer mi centro de bienestar →</a>
@@ -816,7 +858,7 @@ fbq('track','PageView');
       <a href="https://www.youtube.com/@ChelisTorres" target="_blank" rel="noopener">YouTube</a>
     </div>
     <p class="pie-extra">Bienestar físico: <a href="bienestar.html">mi centro de bienestar Immunotec</a></p>
-    <p class="pie-legal">La información de este sitio es orientativa y no sustituye una valoración profesional. Si estás en una situación de urgencia, marca al 911 o a la Línea de la Vida: 800 911 2000.</p>
+    <p class="pie-legal"><a href="aviso-privacidad.html">Aviso de privacidad</a> · La información de este sitio es orientativa y no sustituye una valoración profesional. Si estás en una situación de urgencia, marca al 911 o a la Línea de la Vida: 800 911 2000.</p>
   </div>
 </footer>
 
@@ -921,68 +963,14 @@ if (formulario) {
   });
 }
 
-// Lista de guías: se lee del archivo programas.txt (lo más reciente arriba)
-const MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-function leerFecha(txt) {
-  const m = (txt || '').trim().match(/^(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{2,4})$/);
-  if (!m) return null;
-  let anio = +m[3]; if (anio < 100) anio += 2000;
-  const f = new Date(anio, +m[2] - 1, +m[1]);
-  return isNaN(f) ? null : f;
-}
-fetch('programas.txt', { cache: 'no-cache' })
-  .then(r => r.ok ? r.text() : Promise.reject())
-  .then(txt => {
-    const lista = [];
-    txt.split(/\r?\n/).forEach((linea, orden) => {
-      linea = linea.trim();
-      if (!linea || linea.startsWith('#')) return;
-      let fecha = null, titulo = linea;
-      const partes = linea.split('|');
-      if (partes.length > 1) {
-        fecha = leerFecha(partes[0]);
-        titulo = partes.slice(1).join('|').trim();
-        if (!fecha) titulo = linea.replace(/\|/g, ' ').trim();
-      }
-      if (titulo) lista.push({ titulo, fecha, orden });
-    });
-    if (!lista.length) return;
-    // Primero los que tienen fecha (del más nuevo al más viejo), luego los demás en su orden
-    lista.sort((a, b) => {
-      if (a.fecha && b.fecha) return b.fecha - a.fecha || a.orden - b.orden;
-      if (a.fecha) return -1;
-      if (b.fecha) return 1;
-      return a.orden - b.orden;
-    });
-    const sel = document.getElementById('pdf-tema');
-    sel.innerHTML = '';
-    lista.forEach(p => {
-      const o = document.createElement('option');
-      o.textContent = p.titulo;
-      o.value = p.titulo;
-      sel.append(o);
-    });
-    sel.selectedIndex = 0;
-    const nuevo = lista[0];
-    const aviso = document.getElementById('programa-nuevo');
-    if (aviso && nuevo.fecha) {
-      const b = document.createElement('b');
-      b.textContent = 'Programa del ' + nuevo.fecha.getDate() + ' de ' + MESES[nuevo.fecha.getMonth()];
-      aviso.append(b, document.createTextNode('«' + nuevo.titulo + '»'));
-      aviso.hidden = false;
-    }
-  })
-  .catch(() => {});
-
-// Formulario de PDF gratuito: pide nombre y número y abre WhatsApp
+// Formulario de PDF gratuito
 const formPdf = document.getElementById('form-pdf');
 if (formPdf) {
   formPdf.addEventListener('submit', e => {
     e.preventDefault();
     const n = document.getElementById('pdf-nombre').value.trim();
-    const numero = document.getElementById('pdf-numero').value.trim();
     const t = document.getElementById('pdf-tema').value;
-    const texto = 'Hola Chelis, soy ' + n + ' (mi número es ' + numero + '). Te escuché en Emociones al aire y me gustaría recibir el PDF: «' + t + '».';
+    const texto = 'Hola Chelis, soy ' + n + '. Te escuché en Emociones al aire y me gustaría recibir el PDF: «' + t + '».';
     window.open('https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
   });
 }
