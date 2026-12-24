@@ -549,7 +549,7 @@ fbq('track','PageView');
     <h1>Líderes y equipos que cambian su conducta en el puesto, no solo su discurso en el aula.</h1>
     <p class="entrada">Integramos la Terapia Cognitivo-Conductual, el liderazgo práctico y la experiencia comercial para que lo aprendido se note en la operación. Presencial en tu empresa o en línea, en Guadalajara y en todo México.</p>
     <div class="emp-acciones">
-      <a class="boton boton--wa" data-wa="🏢 EMPRESAS · Hola Chelis, me interesa el Diagnóstico Exprés sin costo para mi empresa.">Solicitar Diagnóstico Exprés sin costo</a>
+      <a class="boton boton--wa btn-form-expres" href="https://docs.google.com/forms/d/e/1FAIpQLScG4JwBqhWgCJ43IkgEBavEUrNtjK7JSG_ZREHiNLhHjA_UsQ/viewform" target="_blank" rel="noopener">Responder el Diagnóstico Exprés (10 min, sin costo)</a>
       <a class="boton boton--claro" href="#catalogo">Ver los 23 programas</a>
     </div>
     <div class="emp-cifras">
@@ -594,13 +594,10 @@ fbq('track','PageView');
         <p class="etiqueta">Nivel 1 · 1 semana</p>
         <h3>Diagnóstico Exprés</h3>
         <p class="precio">Sin costo</p>
-        <p><b>Qué hacemos:</b> entrevista de 60 a 90 minutos con Dirección o RH y una encuesta breve en línea a los líderes involucrados.</p>
-        <p><b>Qué recibes:</b> mapa de prioridades de una página y la recomendación de qué taller, curso o seminario conviene y por qué.</p>
-        <p><b>Antes de la sesión:</b> llena la autoevaluación de 15 minutos en Google Sheets y obtén al instante tu semáforo en 6 dimensiones y tus 3 prioridades.</p>
-        <div class="nivel-botones">
-          <a class="boton boton--wa" data-wa="🏢 EMPRESAS · Hola Chelis, quiero agendar el Diagnóstico Exprés sin costo para mi empresa.">Agendar sin costo</a>
-          <a class="boton boton--linea" id="btn-plantilla-expres" href="https://docs.google.com/spreadsheets/d/10zArTqsANAcC3LqVPEbv3nmd-poYSaVNQoS1kmUikOk/copy" target="_blank" rel="noopener">Descargar autoevaluación gratis</a>
-        </div>
+        <p><b>Cómo funciona:</b> respondes un cuestionario de 10 minutos sobre tu empresa (estrategia, estructura, personas, liderazgo, comunicación y NOM-035).</p>
+        <p><b>Qué recibes:</b> en menos de 48 horas hábiles te enviamos por WhatsApp tu <b>Mapa de prioridades</b>: semáforo en 6 dimensiones, tus 3 prioridades y por dónde empezar.</p>
+        <p><b>Después:</b> una llamada de 20 minutos para revisarlo juntos.</p>
+        <a class="boton boton--wa btn-form-expres" href="https://docs.google.com/forms/d/e/1FAIpQLScG4JwBqhWgCJ43IkgEBavEUrNtjK7JSG_ZREHiNLhHjA_UsQ/viewform" target="_blank" rel="noopener">Responder el cuestionario</a>
       </article>
       <article class="nivel">
         <p class="etiqueta">Nivel 2 · 2 a 3 semanas</p>
@@ -624,7 +621,7 @@ fbq('track','PageView');
       <div class="pc-txt">
         <p class="etiqueta">Herramienta de autodiagnóstico · Plantilla de Google Sheets</p>
         <h3>Diagnóstico Organizacional Completo + NOM-035</h3>
-        <p>La misma herramienta que usamos con nuestros clientes, lista para que tu equipo la llene: 13 secciones que calculan solas la rotación general, temprana, por área y por jefe, el <b>costo de la rotación</b>, el ausentismo, y un módulo de <b>NOM-035-STPS-2018</b> que te dice qué guías te aplican, el tamaño de muestra, tu grado de cumplimiento y qué acciones indica la norma según tu nivel de riesgo.</p>
+        <p>Una herramienta profesional lista para que tu equipo la llene: 13 secciones que calculan solas la rotación general, temprana, por área y por jefe, el <b>costo de la rotación</b>, el ausentismo, y un módulo de <b>NOM-035-STPS-2018</b> que te dice qué guías te aplican, el tamaño de muestra, tu grado de cumplimiento y qué acciones indica la norma según tu nivel de riesgo.</p>
         <ul>
           <li>Estrategia, estructura, operación, calidad, seguridad, liderazgo y cultura</li>
           <li>Indicadores automáticos con focos rojos</li>
@@ -795,7 +792,7 @@ fbq('track','PageView');
       <h2>Cuéntame qué está pasando en tu equipo</h2>
       <p>Llena estos datos y se abrirá WhatsApp con tu mensaje listo para enviar. Te respondo personalmente.</p>
       <ul>
-        <li>Diagnóstico Exprés sin costo para empezar.</li>
+        <li>Diagnóstico Exprés sin costo: cuestionario de 10 minutos y resultado por WhatsApp.</li>
         <li>Propuesta a la medida en pocos días.</li>
         <li>Presencial o en línea, en todo México.</li>
       </ul>
@@ -863,8 +860,8 @@ document.addEventListener('click', e => {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-compra]');
   if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: 490, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
-  const p = e.target.closest('#btn-plantilla-expres');
-  if (p && window.fbq) fbq('track', 'Lead', {content_name: 'Diagnostico Expres plantilla'});
+  const p = e.target.closest('.btn-form-expres');
+  if (p && window.fbq) fbq('track', 'Lead', {content_name: 'Diagnostico Expres formulario'});
 });
 const fe = document.getElementById('form-empresa');
 fe.addEventListener('submit', e => {
