@@ -495,6 +495,9 @@ form .boton{width:100%;justify-content:center}
 .pc-txt h3{font-family:var(--display);font-weight:400;font-size:27px;color:var(--pino);margin:6px 0 10px;line-height:1.2}
 .pc-txt p{font-size:15.5px;color:var(--tinta-suave)}
 .pc-txt ul{margin:12px 0 0 18px;font-size:15px;color:var(--tinta-suave)}
+.pc-pasos{margin:14px 0 0 20px;font-size:15px;color:var(--tinta-suave)}
+.pc-pasos li{margin-bottom:6px}
+.pc-pasos b{color:var(--tinta)}
 .pc-precio{background:var(--pino);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px}
 .pc-monto{font-family:var(--display);font-size:56px;line-height:1;color:#D8AE71}
 .pc-mxn{font-size:14px;opacity:.85}
@@ -619,20 +622,20 @@ fbq('track','PageView');
 
     <div class="plantilla-completa">
       <div class="pc-txt">
-        <p class="etiqueta">Herramienta de autodiagnóstico · Plantilla de Google Sheets</p>
+        <p class="etiqueta">Diagnóstico profesional · en línea</p>
         <h3>Diagnóstico Organizacional Completo + NOM-035</h3>
-        <p>Una herramienta profesional lista para que tu equipo la llene: 13 secciones que calculan solas la rotación general, temprana, por área y por jefe, el <b>costo de la rotación</b>, el ausentismo, y un módulo de <b>NOM-035-STPS-2018</b> que te dice qué guías te aplican, el tamaño de muestra, tu grado de cumplimiento y qué acciones indica la norma según tu nivel de riesgo.</p>
-        <ul>
-          <li>Estrategia, estructura, operación, calidad, seguridad, liderazgo y cultura</li>
-          <li>Indicadores automáticos con focos rojos</li>
-          <li>Lista de verificación de las obligaciones de la NOM-035</li>
-          <li>Instrucciones paso a paso y avance de llenado</li>
-        </ul>
+        <p>Un diagnóstico a fondo de tu empresa, con mi análisis personal y una sesión de entrega de resultados.</p>
+        <ol class="pc-pasos">
+          <li><b>Pagas en línea</b> de forma segura.</li>
+          <li><b>Respondes un cuestionario</b> de 25 a 30 minutos: personal y rotación, estrategia, estructura, liderazgo, cultura, operación, bienestar y NOM-035.</li>
+          <li><b>Analizo tus respuestas</b> y preparo tu informe: semáforo en 7 dimensiones, rotación y su costo, cumplimiento de la NOM-035 y tus 3 prioridades.</li>
+          <li><b>Te lo entrego en una sesión de 1 hora</b> por Zoom o Google Meet, con recomendaciones concretas de por dónde empezar.</li>
+        </ol>
       </div>
       <div class="pc-precio">
-        <span class="pc-monto">$490</span><span class="pc-mxn">MXN · pago único</span>
-        <a class="boton boton--wa" data-compra="diagnostico-completo" data-wa="🏢 EMPRESAS · Hola Chelis, quiero adquirir la plantilla de Diagnóstico Organizacional Completo + NOM-035 ($490 MXN).">Adquirir plantilla</a>
-        <span class="pc-nota">Te la enviamos por WhatsApp al confirmar tu pago.</span>
+        <span class="pc-monto">$900</span><span class="pc-mxn">MXN · pago único</span>
+        <a class="boton boton--wa" id="btn-pago-completo" data-compra="diagnostico-completo" href="https://wa.me/523313974617?text=%F0%9F%8F%A2%20EMPRESAS%20%C2%B7%20Hola%20Chelis%2C%20quiero%20contratar%20el%20Diagn%C3%B3stico%20Organizacional%20Completo%20%2B%20NOM-035%20%28%24900%29.%20%C2%BFC%C3%B3mo%20realizo%20el%20pago%3F" target="_blank" rel="noopener">Pagar y comenzar</a>
+        <span class="pc-nota">Al confirmar tu pago se abre el cuestionario. Incluye la sesión de entrega de 1 hora.</span>
       </div>
     </div>
   </div>
@@ -808,7 +811,7 @@ fbq('track','PageView');
           <select id="e-personas"><option>Menos de 15</option><option>15 a 30</option><option>31 a 60</option><option>Más de 60</option><option>Aún no lo sé</option></select></div>
       </div>
       <div><label for="e-interes">Me interesa</label>
-        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Plantilla Diagnóstico Completo + NOM-035 ($490)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
+        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($900)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
       <div><label for="e-mensaje">¿Qué te gustaría resolver? (opcional)</label><textarea id="e-mensaje" placeholder="Ej. mis supervisores no dan seguimiento y la rotación subió."></textarea></div>
       <button class="boton boton--wa" type="submit">Enviar por WhatsApp</button>
       <p class="nota">Tus datos solo se usan para responderte. Consulta el <a href="aviso-privacidad.html">aviso de privacidad</a>.</p>
@@ -859,7 +862,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-compra]');
-  if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: 490, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
+  if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: 900, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
   const p = e.target.closest('.btn-form-expres');
   if (p && window.fbq) fbq('track', 'Lead', {content_name: 'Diagnostico Expres formulario'});
 });
