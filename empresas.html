@@ -505,6 +505,8 @@ form .boton{width:100%;justify-content:center}
 .pc-precio .boton{width:100%;justify-content:center;text-align:center}
 .pc-despues{background:#fff;color:var(--tinta);padding:14px;border-radius:2px;width:100%}
 .pc-despues b{display:block;margin-bottom:8px}
+.pc-total{font-size:15px;opacity:.95}
+.pc-total b{color:#D8AE71;font-size:17px}
 .pc-abono{font-size:14px;background:rgba(255,255,255,.12);border-left:3px solid #D8AE71;padding:8px 10px;line-height:1.45}
 .pc-nivel{margin-top:14px;font-size:14px;color:var(--tinta-suave);background:var(--niebla);border-left:3px solid var(--laton);padding:10px 12px}
 .pc-nivel a{color:var(--pino);font-weight:700}
@@ -640,15 +642,15 @@ fbq('track','PageView');
         <p class="pc-nivel">Se basa en la información que proporciona la Dirección o RH. Si necesitas escuchar a todo tu personal o cumplir la NOM-035 con los cuestionarios oficiales, el siguiente paso es el <a href="#diagnostico">Diagnóstico Organizacional Profundo</a>.</p>
       </div>
       <div class="pc-precio">
-        <span class="pc-monto">$890</span><span class="pc-mxn">MXN · pago único · más IVA si requieres factura</span>
-        <a class="boton boton--wa btn-pago" data-compra="890" href="https://mpago.la/2Jxtggf" target="_blank" rel="noopener">Pagar $890 · sin factura</a>
-        <a class="boton boton--claro btn-pago" data-compra="1032.40" href="https://mpago.la/1B4Yex9" target="_blank" rel="noopener">Pagar $1,032.40 · con factura (IVA incluido)</a>
-        <span class="pc-abono">✓ Si después contratas el Diagnóstico Profundo o un programa de capacitación, <b>te abonamos el monto pagado</b>.</span>
+        <span class="pc-monto">$890</span><span class="pc-mxn">MXN + IVA · pago único</span>
+        <span class="pc-total">Total: <b>$1,032.40</b> IVA incluido · con factura si la requieres</span>
+        <a class="boton boton--wa btn-pago" data-compra="1032.40" href="https://mpago.la/1B4Yex9" target="_blank" rel="noopener">Pagar $1,032.40 y comenzar</a>
+        <span class="pc-abono">✓ Si después contratas el Diagnóstico Profundo o un programa de capacitación, <b>te abonamos los $890</b>.</span>
         <div class="pc-despues" id="pc-despues" hidden>
           <b>¿Ya realizaste tu pago?</b>
           <a class="boton boton--wa" href="diagnostico-completo-acceso.html">Sí, abrir el cuestionario →</a>
         </div>
-        <span class="pc-nota">Pago seguro con Mercado Pago: tarjeta, OXXO o transferencia. Después de pagar, regresa a esta página y da clic en «Abrir el cuestionario». Si requieres factura, ahí mismo capturas tus datos fiscales. Incluye la sesión de entrega de 1 hora.</span>
+        <span class="pc-nota">Pago seguro con Mercado Pago: tarjeta, OXXO o transferencia. Después de pagar, regresa a esta página y da clic en «Abrir el cuestionario». Si requieres factura, en el cuestionario capturas tus datos fiscales. Incluye la sesión de entrega de 1 hora.</span>
       </div>
     </div>
   </div>
@@ -824,7 +826,7 @@ fbq('track','PageView');
           <select id="e-personas"><option>Menos de 15</option><option>15 a 30</option><option>31 a 60</option><option>Más de 60</option><option>Aún no lo sé</option></select></div>
       </div>
       <div><label for="e-interes">Me interesa</label>
-        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($890)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
+        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($890 + IVA)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
       <div><label for="e-mensaje">¿Qué te gustaría resolver? (opcional)</label><textarea id="e-mensaje" placeholder="Ej. mis supervisores no dan seguimiento y la rotación subió."></textarea></div>
       <button class="boton boton--wa" type="submit">Enviar por WhatsApp</button>
       <p class="nota">Tus datos solo se usan para responderte. Consulta el <a href="aviso-privacidad.html">aviso de privacidad</a>.</p>
