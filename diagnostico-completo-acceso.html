@@ -420,11 +420,11 @@ fbq('track','PageView');
   <div class="envoltura">
     <a class="acc-logo" href="index.html"><img src="fotos/logo-recorte.png" alt="Chelis Torres · Transformación humana y organizacional"></a>
     <div class="acc-caja">
-      <span class="ok">✓ Pago recibido</span>
+      <span class="ok">✓ Gracias por tu pago</span>
       <h1>¡Gracias! Comencemos tu Diagnóstico Organizacional Completo</h1>
       <p>Estos son los pasos. El primero lo haces ahora; del resto me encargo yo.</p>
       <ol class="acc-pasos">
-        <li><b>Responde el cuestionario</b><span>Toma de 25 a 30 minutos. Lo ideal es que lo responda quien dirige la empresa o Recursos Humanos, con los datos a la mano. Usa el mismo correo con el que pagaste.</span><br>
+        <li><b>Responde el cuestionario</b><span>Toma de 25 a 30 minutos. Lo ideal es que lo responda quien dirige la empresa o Recursos Humanos, con los datos a la mano. Usa el mismo correo con el que pagaste. Si pagaste con factura, elige «Sí, requiero factura» y captura tus datos fiscales.</span><br>
           <a class="boton boton--wa" id="btn-cuestionario" href="https://docs.google.com/forms/d/e/1FAIpQLSevkecpdehqGAC9o0yW0cwexjyGJwXiL-iiq54wLTGVGwh9dQ/viewform" target="_blank" rel="noopener">Abrir el cuestionario</a></li>
         <li><b>Analizo tus respuestas</b><span>Preparo tu informe: semáforo en 7 dimensiones, rotación y su costo, cumplimiento de la NOM-035 y tus 3 prioridades.</span></li>
         <li><b>Agendamos tu sesión</b><span>En menos de 72 horas hábiles te escribo por WhatsApp para confirmar día y hora.</span></li>
@@ -435,7 +435,7 @@ fbq('track','PageView');
   </div>
 </main>
 <script>
-if (window.fbq) fbq('track', 'Purchase', {value: 890, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
+if (window.fbq) fbq('trackCustom', 'AccesoDiagnosticoCompleto', {value: 890, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
 document.getElementById('btn-cuestionario').addEventListener('click', () => { if (window.fbq) fbq('trackCustom', 'CuestionarioCompletoAbierto'); });
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cd03a13441f84da8b8beb46b7d82de56"}'></script><!-- End Cloudflare Web Analytics -->
