@@ -633,8 +633,8 @@ fbq('track','PageView');
         </ol>
       </div>
       <div class="pc-precio">
-        <span class="pc-monto">$900</span><span class="pc-mxn">MXN · pago único</span>
-        <a class="boton boton--wa" id="btn-pago-completo" data-compra="diagnostico-completo" href="https://wa.me/523313974617?text=%F0%9F%8F%A2%20EMPRESAS%20%C2%B7%20Hola%20Chelis%2C%20quiero%20contratar%20el%20Diagn%C3%B3stico%20Organizacional%20Completo%20%2B%20NOM-035%20%28%24900%29.%20%C2%BFC%C3%B3mo%20realizo%20el%20pago%3F" target="_blank" rel="noopener">Pagar y comenzar</a>
+        <span class="pc-monto">$890</span><span class="pc-mxn">MXN · pago único</span>
+        <a class="boton boton--wa" id="btn-pago-completo" data-compra="diagnostico-completo" href="https://wa.me/523313974617?text=%F0%9F%8F%A2%20EMPRESAS%20%C2%B7%20Hola%20Chelis%2C%20quiero%20contratar%20el%20Diagn%C3%B3stico%20Organizacional%20Completo%20%2B%20NOM-035%20%28%24890%29.%20%C2%BFC%C3%B3mo%20realizo%20el%20pago%3F" target="_blank" rel="noopener">Pagar y comenzar</a>
         <span class="pc-nota">Al confirmar tu pago se abre el cuestionario. Incluye la sesión de entrega de 1 hora.</span>
       </div>
     </div>
@@ -811,7 +811,7 @@ fbq('track','PageView');
           <select id="e-personas"><option>Menos de 15</option><option>15 a 30</option><option>31 a 60</option><option>Más de 60</option><option>Aún no lo sé</option></select></div>
       </div>
       <div><label for="e-interes">Me interesa</label>
-        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($900)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
+        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($890)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
       <div><label for="e-mensaje">¿Qué te gustaría resolver? (opcional)</label><textarea id="e-mensaje" placeholder="Ej. mis supervisores no dan seguimiento y la rotación subió."></textarea></div>
       <button class="boton boton--wa" type="submit">Enviar por WhatsApp</button>
       <p class="nota">Tus datos solo se usan para responderte. Consulta el <a href="aviso-privacidad.html">aviso de privacidad</a>.</p>
@@ -862,7 +862,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-compra]');
-  if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: 900, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
+  if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: 890, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
   const p = e.target.closest('.btn-form-expres');
   if (p && window.fbq) fbq('track', 'Lead', {content_name: 'Diagnostico Expres formulario'});
 });
