@@ -642,10 +642,10 @@ fbq('track','PageView');
         <p class="pc-nivel">Se basa en la información que proporciona la Dirección o RH. Si necesitas escuchar a todo tu personal o cumplir la NOM-035 con los cuestionarios oficiales, el siguiente paso es el <a href="#diagnostico">Diagnóstico Organizacional Profundo</a>.</p>
       </div>
       <div class="pc-precio">
-        <span class="pc-monto">$890</span><span class="pc-mxn">MXN + IVA · pago único</span>
-        <span class="pc-total">Total: <b>$1,032.40</b> IVA incluido · con factura si la requieres</span>
-        <a class="boton boton--wa btn-pago" data-compra="1032.40" href="https://mpago.la/1B4Yex9" target="_blank" rel="noopener">Pagar $1,032.40 y comenzar</a>
-        <span class="pc-abono">✓ Si después contratas el Diagnóstico Profundo o un programa de capacitación, <b>te abonamos los $890</b>.</span>
+        <span class="pc-monto">$3,980</span><span class="pc-mxn">MXN + IVA · pago único</span>
+        <span class="pc-total">Total: <b>$4,616.80</b> con IVA · con factura si la requieres</span>
+        <a class="boton boton--wa btn-pago" data-compra="4616.80" href="https://mpago.la/2kxKw5f" target="_blank" rel="noopener">Pagar $4,616.80 y comenzar</a>
+        <span class="pc-abono">✓ Si después contratas el Diagnóstico Profundo o un programa de capacitación, <b>te abonamos los $3,980</b>.</span>
         <div class="pc-despues" id="pc-despues" hidden>
           <b>¿Ya realizaste tu pago?</b>
           <a class="boton boton--wa" href="diagnostico-completo-acceso.html">Sí, ¿qué sigue? →</a>
@@ -826,7 +826,7 @@ fbq('track','PageView');
           <select id="e-personas"><option>Menos de 15</option><option>15 a 30</option><option>31 a 60</option><option>Más de 60</option><option>Aún no lo sé</option></select></div>
       </div>
       <div><label for="e-interes">Me interesa</label>
-        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($890 + IVA)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
+        <select id="e-interes"><option>Diagnóstico Exprés sin costo</option><option>Detección de Necesidades de Capacitación (DNC)</option><option>Diagnóstico Organizacional Profundo</option><option>Diagnóstico Completo + NOM-035 ($3,980 + IVA)</option><option>Una conferencia</option><option>L-01 · Liderando Personas</option><option>L-02 · Liderazgo sin Envolturas</option><option>L-03 · Liderazgo Operativo Consciente</option><option>L-04 · Desarrollo Integral de Supervisores</option><option>L-05 · Hacer que las Cosas Sucedan</option><option>L-06 · Líder Coach</option><option>K-01 · Comunicación Asertiva y Feedback</option><option>K-02 · Del Conflicto al Acuerdo</option><option>K-03 · Accountability: Hacerse Cargo</option><option>K-04 · Equipos de Alto Rendimiento</option><option>E-01 · Inteligencia Emocional en el Trabajo</option><option>E-02 · Bienestar en Piso</option><option>E-03 · Salud Mental en el Trabajo</option><option>E-04 · Líder sin Desgaste</option><option>V-01 · Venta Consultiva</option><option>V-02 · Ventas Telefónicas Efectivas</option><option>V-03 · Calidad en el Servicio</option><option>V-04 · Fuerza Comercial Imparable</option><option>H-01 · Trabajando con Corazón</option><option>H-02 · Reinventarse</option><option>H-03 · Finanzas Personales</option><option>H-04 · Primeros 90 Días</option><option>H-05 · Hablar en Público con Impacto</option><option>Otro / aún no lo sé</option></select></div>
       <div><label for="e-mensaje">¿Qué te gustaría resolver? (opcional)</label><textarea id="e-mensaje" placeholder="Ej. mis supervisores no dan seguimiento y la rotación subió."></textarea></div>
       <button class="boton boton--wa" type="submit">Enviar por WhatsApp</button>
       <p class="nota">Tus datos solo se usan para responderte. Consulta el <a href="aviso-privacidad.html">aviso de privacidad</a>.</p>
@@ -878,7 +878,7 @@ document.addEventListener('click', e => {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-compra]');
   if (b) {
-    if (window.fbq) fbq('track', 'InitiateCheckout', {value: parseFloat(b.dataset.compra) || 890, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
+    if (window.fbq) fbq('track', 'InitiateCheckout', {value: parseFloat(b.dataset.compra) || 4616.80, currency: 'MXN', content_name: 'Diagnostico Completo NOM-035'});
     const d = document.getElementById('pc-despues'); if (d) d.hidden = false;
   }
   const p = e.target.closest('.btn-form-expres');
