@@ -268,6 +268,23 @@ a{color:inherit}
 @media(max-width:560px){.ruta,.catalogo{grid-template-columns:1fr}.aliada{flex-direction:column;align-items:flex-start}}
 .pie-extra{font-size:13.5px;opacity:.8;margin-top:14px}
 .pie-extra a{color:inherit}
+/* PROGRAMAS COMPLETOS DE RADIO */
+.sub-seccion--clara{color:var(--niebla)}
+.programas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.programa{background:rgba(255,255,255,.055);border:1px solid rgba(216,174,113,.28);border-radius:2px;overflow:hidden}
+.programa[hidden]{display:none}
+.programa-video{aspect-ratio:16/9;background:var(--tinta)}
+.programa-video iframe{width:100%;height:100%;border:0;display:block}
+.programa-texto{padding:22px 22px 24px}
+.programa-texto .etiqueta{font-size:11.5px}
+.programa-texto h4{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.25;margin:6px 0 10px}
+.programa-texto p:last-child{font-size:15.5px;color:#C4D0C9}
+.programas-cierre{margin-top:34px}
+.programas-cierre .boton{margin-top:14px}
+.programas-nota{font-size:13.5px;color:#B9C7BF;margin-top:14px}
+.galeria-seccion--oscura .programas-cierre + .galeria{margin-top:56px}
+@media(max-width:900px){.programas{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.programas{grid-template-columns:1fr}}
 /* VIDEOS CORTOS Y MATERIALES */
 .shorts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;max-width:900px}
 .short{aspect-ratio:9/16;background:var(--tinta);border-radius:6px;overflow:hidden}
@@ -664,6 +681,45 @@ fbq('track','PageView');
     <!-- EDITA AQUÍ: enlace a la radio por internet -->
     <a class="boton boton--radio" href="https://despiertaradiofm.com/" target="_blank" rel="noopener">▶ Escúchanos en vivo en Despierta Radio</a>
     <a class="boton boton--radio" href="https://www.youtube.com/@ChelisTorres" target="_blank" rel="noopener">▶ Ver los programas en YouTube</a>
+
+    <h3 class="sub-seccion sub-seccion--clara" id="programas">Programas completos</h3>
+    <p class="bajada">¿Te perdiste el programa del lunes? Míralo aquí, a tu ritmo.</p>
+    <!-- EDITA AQUÍ: para agregar un programa, copia un bloque <article class="programa">…</article>, pégalo hasta arriba
+         y cambia el código del video (lo que va después de v= en el enlace de YouTube), los minutos, el título y el texto.
+         Si el video todavía no se estrena, agrega  hidden data-desde="AAAA-MM-DDTHH:MM:00-06:00"  dentro de <article>:
+         el programa aparece solo en la página cuando llega ese día y esa hora (hora del centro de México). -->
+    <div class="programas">
+      <!-- Se estrena el 6 de enero de 2027, 8:00 a. m. -->
+      <article class="programa" hidden data-desde="2027-01-06T08:00:00-06:00">
+        <div class="programa-video"><iframe src="https://www.youtube-nocookie.com/embed/NTGvn6hAR1Q" title="Programa completo: ¿Por qué dejo todo para después? No es flojera" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="programa-texto"><p class="etiqueta">Programa completo · 16 min</p><h4>¿Por qué dejo todo para después? No es flojera</h4><p>Posponer tiene más que ver con las emociones que con la flojera. Haz con nosotros un ejercicio de 10 minutos para dar el primer paso.</p></div>
+      </article>
+      <!-- Se estrena el 28 de diciembre de 2026, 8:00 a. m. -->
+      <article class="programa" hidden data-desde="2026-12-28T08:00:00-06:00">
+        <div class="programa-video"><iframe src="https://www.youtube-nocookie.com/embed/PrR6EwcwPq4" title="Programa completo: Lo que se permite, se repite: cómo poner límites sin pelear" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="programa-texto"><p class="etiqueta">Programa completo · 16 min</p><h4>Lo que se permite, se repite: cómo poner límites sin pelear</h4><p>Los pequeños permisos de todos los días se vuelven la cultura de tu equipo. Practica cómo separar el hecho de la historia antes de poner un límite.</p></div>
+      </article>
+      <article class="programa">
+        <div class="programa-video"><iframe src="https://www.youtube-nocookie.com/embed/gEUMFChbulo" title="Programa completo: El costo del radio pasillo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="programa-texto"><p class="etiqueta">Programa completo · 17 min</p><h4>El costo del radio pasillo</h4><p>El rumor crece donde falta información. Tres preguntas para dejar de hablar de alguien y empezar a hablar con esa persona.</p></div>
+      </article>
+      <article class="programa">
+        <div class="programa-video"><iframe src="https://www.youtube-nocookie.com/embed/tA1xOpvjwOw" title="Programa completo: Modelo de comunicación CLARO" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="programa-texto"><p class="etiqueta">Programa completo · 16 min</p><h4>Modelo de comunicación CLARO</h4><p>Esa conversación difícil que llevas semanas posponiendo, en cinco pasos: contexto, lo que observé, afecto, requerimiento y opción.</p></div>
+      </article>
+      <article class="programa">
+        <div class="programa-video"><iframe src="https://www.youtube-nocookie.com/embed/njHG2Sz2MhQ" title="Programa completo: La pausa inteligente" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="programa-texto"><p class="etiqueta">Programa completo · 19 min</p><h4>La pausa inteligente</h4><p>Cinco minutos para no contestar desde el incendio: respiras, le hablas a tu mente con claridad y eliges una sola acción.</p></div>
+      </article>
+    </div>
+    <div class="programas-cierre">
+      <p class="bajada">¿Quieres llevar estos temas a tu empresa? Escríbeme la palabra EQUIPO.</p>
+      <a class="boton boton--wa" data-wa="EQUIPO. Hola Chelis, vi los programas de Emociones al aire en tu página y quiero llevar estos temas a mi empresa.">
+        <svg class="icono-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-1.13.07-1.83-.11-.42-.11-.96-.29-1.66-.59-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.01.9 2.16.07.14.12.31.02.5-.09.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.75 1.23 1.6 1.99 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        Escribir EQUIPO al 33 1397 4617
+      </a>
+      <p class="programas-nota">Este contenido es educativo y no sustituye una consulta psicológica.</p>
+    </div>
     <div class="galeria">
       <figure><img src="fotos/radio-1.jpg" alt="Chelis Torres en KY 94.7 FM, La radio de la ciudad" loading="lazy"><figcaption>KY 94.7 FM · La radio de la ciudad</figcaption></figure>
       <figure><img src="fotos/radio-al-aire.jpg" alt="Chelis Torres al aire en ¡Despierta!, KY 94.7 FM" loading="lazy"><figcaption>Al aire en «¡Despierta!», KY 94.7 FM</figcaption></figure>
@@ -968,6 +1024,11 @@ if (CONFIG.testimonios && CONFIG.testimonios.length) {
   document.getElementById('testimonios').hidden = false;
   document.getElementById('menu-testimonios').hidden = false;
 }
+
+// Muestra los programas de radio que ya se estrenaron
+document.querySelectorAll('.programa[data-desde]').forEach(p => {
+  if (Date.now() >= Date.parse(p.dataset.desde)) p.hidden = false;
+});
 
 // 5. El formulario se convierte en un mensaje de WhatsApp
 const formulario = document.getElementById('formulario');
