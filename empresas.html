@@ -27,7 +27,8 @@
   --tinta-suave:#4C5B55; /* texto secundario */
   --pino:#2A5347;        /* color de marca, secciones oscuras */
   --laton:#A97430;       /* acento, se usa poco a propósito */
-  --wa:#128C4A;          /* verde de WhatsApp */
+  --laton-texto:#80551E; /* el mismo acento, más oscuro, para letras pequeñas */
+  --wa:#0F7D41;          /* verde de WhatsApp */
   --linea:#C9CFC5;
 
   --display:'Spectral', Georgia, serif;
@@ -54,7 +55,7 @@ a{color:inherit}
 /* --- etiquetas pequeñas --- */
 .etiqueta{
   font-size:12px;letter-spacing:.16em;text-transform:uppercase;
-  font-weight:700;color:var(--laton);
+  font-weight:700;color:var(--laton-texto);
 }
 
 /* --- botones --- */
@@ -68,7 +69,7 @@ a{color:inherit}
 .boton:hover{transform:translateY(-2px)}
 .boton:focus-visible{outline:3px solid var(--laton);outline-offset:3px}
 .boton--wa{background:var(--wa);color:#fff}
-.boton--wa:hover{background:#0f7a40}
+.boton--wa:hover{background:#0b6635}
 .boton--linea{background:transparent;color:var(--pino);border:1.5px solid var(--pino)}
 .boton--linea:hover{background:var(--pino);color:var(--niebla)}
 .boton--radio{background:#D8AE71;color:var(--tinta);margin-top:26px}
@@ -103,10 +104,24 @@ a{color:inherit}
 .menu a:hover{color:var(--pino)}
 .menu .boton{padding:11px 20px;font-size:15px}
 @media(max-width:1180px){ .menu a:not(.boton){font-size:14px} .menu{gap:14px} }
-/* Con "Kit GROW" el menú va más junto; en pantallas medianas ese enlace se oculta para no apretar el logo */
-@media(min-width:1181px){ .menu{gap:12px} .menu a:not(.boton){font-size:14px} .menu .boton{padding:11px 15px;font-size:14.5px} }
-@media(max-width:1180px){ .menu a.menu-kit{display:none} }
-@media(max-width:980px){ .menu a:not(.boton){display:none} }
+/* --- menú en celular --- */
+.menu a[hidden]{display:none}
+/* "Kit GROW" solo sale en el menú de celular: en computadora no cabe sin apretar el logo */
+@media(min-width:981px){ .menu a.menu-kit{display:none} }
+.menu-boton{display:none;font-family:var(--texto);font-size:16px;font-weight:700;color:var(--pino);
+  background:transparent;border:1.5px solid var(--pino);border-radius:2px;padding:11px 18px;cursor:pointer}
+.menu-boton:focus-visible{outline:3px solid var(--laton);outline-offset:3px}
+section[id],[id="programas"],[id="materiales"]{scroll-margin-top:92px}
+@media(max-width:980px){
+  .menu-boton{display:block}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--bruma);border-bottom:1px solid var(--linea);padding:8px 24px 20px}
+  .menu.abierto{display:flex}
+  .menu a:not(.boton){display:block;font-size:17px;padding:13px 0;border-bottom:1px solid var(--linea);color:var(--tinta)}
+  .menu a[hidden]:not(.boton){display:none}
+  .menu .boton{justify-content:center;margin-top:16px}
+}
+@media(max-width:700px){.menu .boton{display:none}}
 
 /* ============================================================
    PORTADA
@@ -199,7 +214,7 @@ a{color:inherit}
 }
 .credenciales dt, .credenciales .rubro{
   font-size:12px;letter-spacing:.12em;text-transform:uppercase;
-  font-weight:700;color:var(--laton);padding-top:3px;
+  font-weight:700;color:var(--laton-texto);padding-top:3px;
 }
 .foto-secundaria{aspect-ratio:1/1;background:var(--linea);border-radius:2px;overflow:hidden}
 .foto-secundaria img{width:100%;height:100%;object-fit:cover}
@@ -303,7 +318,7 @@ a{color:inherit}
 .contacto .envoltura{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
 .contacto-info p{margin-top:16px;color:var(--tinta-suave)}
 .dato{margin-top:24px}
-.dato .rubro{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--laton)}
+.dato .rubro{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--laton-texto)}
 .dato a, .dato span{display:block;font-size:17px;text-decoration:none;margin-top:3px}
 .dato a:hover{color:var(--pino)}
 
@@ -373,7 +388,7 @@ form .boton{width:100%;justify-content:center}
 .lema{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--tinta);margin:10px 0 0;max-width:34ch}
 .lema + .pregunta-caja{min-height:190px;margin-top:8px}
 .rutas{padding:72px 0 80px;background:var(--bruma);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
-.rutas .etiqueta{color:var(--laton)}
+.rutas .etiqueta{color:var(--laton-texto)}
 .rutas-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
 .rutas h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.4vw,40px);margin:6px 0 0;line-height:1.15}
 .rutas-cab p{color:var(--tinta-suave);max-width:42ch;font-size:16px}
@@ -456,7 +471,7 @@ form .boton{width:100%;justify-content:center}
 .progs{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
 .prog{background:var(--bruma);border:1px solid var(--linea);border-radius:2px;padding:20px 20px 18px;display:flex;flex-direction:column}
 .prog-cab{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.prog-cod{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--laton)}
+.prog-cod{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--laton-texto)}
 .prog-fmt{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 8px;border-radius:2px;background:#E3EBE6;color:var(--pino)}
 .prog-fmt--curso{background:#F1E6D4;color:#7A5320}
 .prog-fmt--seminario{background:var(--pino);color:#fff}
@@ -544,14 +559,14 @@ fbq('track','PageView');
 <header class="barra">
   <div class="envoltura">
     <a href="index.html" class="marca-logo"><img src="fotos/logo-recorte.png" alt="Chelis Torres · Transformación humana y organizacional"></a>
-    <nav class="menu">
-      <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#perfil">Quién te acompaña</a>
-      <a href="empresas.html">Empresas</a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu">
+      <a href="index.html#servicios">Consulta y cursos</a>
+      <a href="empresas.html" aria-current="page">Empresas</a>
       <a class="menu-kit" href="index.html#kit-grow">Kit GROW</a>
-      <a href="index.html#radio">Radio</a>
-      <a href="index.html#materiales">PDF gratis</a>
-      <a href="index.html#equipo">Equipo</a>
+      <a href="index.html#perfil">Quién te acompaña</a>
+      <a href="index.html#radio">Radio y videos</a>
+      <a href="index.html#materiales">Guías gratis</a>
       <a href="index.html#testimonios" id="menu-testimonios" hidden>Testimonios</a>
       <a href="index.html#contacto">Contacto</a>
       <a class="boton boton--wa" data-wa="🏢 EMPRESAS · Hola Chelis, vi tu página de empresas y me gustaría información.">
@@ -886,6 +901,20 @@ fbq('track','PageView');
 
 <script>
 const WA_NUM = "523313974617";
+// Abre y cierra el menú en celular
+const botonMenu = document.querySelector('.menu-boton');
+if (botonMenu) {
+  const menu = document.getElementById('menu');
+  const abrir = si => {
+    menu.classList.toggle('abierto', si);
+    botonMenu.setAttribute('aria-expanded', si);
+    botonMenu.textContent = si ? 'Cerrar' : 'Menú';
+  };
+  botonMenu.addEventListener('click', () => abrir(!menu.classList.contains('abierto')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) abrir(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') abrir(false); });
+}
+
 document.querySelectorAll('[data-wa]').forEach(el => {
   el.setAttribute('href', 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(el.dataset.wa));
   el.setAttribute('target', '_blank'); el.setAttribute('rel', 'noopener');
