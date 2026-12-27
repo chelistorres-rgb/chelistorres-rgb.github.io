@@ -509,8 +509,12 @@ form .boton{width:100%;justify-content:center}
 .fisico .envoltura>div{max-width:62ch}
 .fisico h2{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.25;margin:8px 0 10px}
 .fisico-nota{margin-top:10px;font-size:14px;color:var(--tinta-suave)}
-.fisico .boton{flex:none}
-@media(max-width:760px){.fisico .envoltura{flex-direction:column;align-items:stretch;gap:24px}.fisico .boton{justify-content:center;text-align:center}}
+.fisico .boton{margin-top:22px}
+.fisico figure{flex:none;width:340px}
+.fisico-video{aspect-ratio:16/9;overflow:hidden;border-radius:2px;background:var(--tinta)}
+.fisico-video iframe{width:100%;height:100%;border:0;display:block}
+.fisico figcaption{margin-top:8px;font-size:14px;color:var(--tinta-suave)}
+@media(max-width:760px){.fisico .envoltura{flex-direction:column;align-items:stretch;gap:28px}.fisico figure{width:100%;max-width:340px}.fisico .boton{display:flex;justify-content:center;text-align:center}}
 .equipo{padding:68px 0;background:var(--bruma);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
 .equipo .envoltura{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .equipo figure{aspect-ratio:16/10;overflow:hidden;border-radius:2px}
@@ -906,10 +910,14 @@ fbq('track','PageView');
     <div>
       <p class="etiqueta">Bienestar físico</p>
       <h2>Mi centro de bienestar Immunotec</h2>
-      <p>Soy consultor independiente de Immunotec. Aquí puedes conocer Immunocal y la Rutina de Bienestar de 30 días.</p>
+      <p>Aquí puedes conocer Immunocal, para mí uno de los mejores suplementos alimenticios, y la Rutina de Bienestar de 30 días.</p>
       <p class="fisico-nota">Immunocal no es un medicamento. Esta actividad es independiente de mis servicios de psicoterapia.</p>
+      <a class="boton boton--linea" href="bienestar.html">Conocer Immunotec →</a>
     </div>
-    <a class="boton boton--linea" href="bienestar.html">Conocer Immunotec →</a>
+    <figure>
+      <div class="fisico-video"><iframe src="https://www.youtube-nocookie.com/embed/xXqqloaGHwA?rel=0" title="Video de Immunotec: cómo preparar Immunocal con jugo de naranja" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <figcaption>Cómo se prepara Immunocal con jugo de naranja</figcaption>
+    </figure>
   </div>
 </section>
 
