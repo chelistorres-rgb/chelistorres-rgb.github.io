@@ -493,8 +493,14 @@ form .boton{width:100%;justify-content:center}
 .guia{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-top:56px;padding-top:48px;border-top:1px solid rgba(216,174,113,.28)}
 #radio .guia .sub-seccion{margin-top:6px}
 .guia form{color:var(--tinta)}
-.clientes{margin-top:26px;font-size:15.5px;color:var(--tinta-suave)}
-.clientes strong{color:var(--tinta)}
+.clientes-titulo{margin-top:34px;font-weight:700;font-size:17px;color:var(--tinta)}
+.logos{list-style:none;margin:14px 0 34px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.logos li{height:104px;padding:14px 18px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--linea);border-radius:2px}
+.logos img{display:block;width:auto;height:auto;max-width:100%;max-height:46px;object-fit:contain}
+.logos .alto{padding:8px 12px}
+.logos .alto img{max-height:84px}
+.logos span{font-weight:700;font-size:18px;color:var(--tinta);text-align:center}
+@media(max-width:900px){.logos{grid-template-columns:repeat(2,1fr);gap:10px}.logos li{height:92px;padding:12px 14px}.logos .alto img{max-height:74px}}
 .empresas .acciones{margin-top:28px}
 .empresas-mas{margin-top:20px}
 .aliadas-linea{display:flex;align-items:center;gap:26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--linea);font-size:15px;color:var(--tinta-suave)}
@@ -811,7 +817,20 @@ fbq('track','PageView');
       <figure><img src="fotos/accion-3.jpg" alt="Chelis Torres en el escenario durante una conferencia" loading="lazy"><figcaption>Conferencia</figcaption></figure>
       <figure><img src="fotos/accion-5.jpg" alt="Chelis Torres en un salón de conferencias" loading="lazy"><figcaption>Programa de liderazgo</figcaption></figure>
     </div>
-    <p class="clientes"><strong>Han confiado en nuestro trabajo:</strong> Grupo MINSA · ALMER · Citi Banamex · ETN · Century 21 Si Now · Grupo Denker · Grupo Virgo · Viparmex · Farmacias DG · Birlos Internacionales</p>
+    <p class="clientes-titulo" id="clientes-titulo">Han confiado en nuestro trabajo</p>
+    <!-- EDITA AQUÍ: para quitar una empresa, borra su línea <li>…</li> -->
+    <ul class="logos" aria-labelledby="clientes-titulo">
+      <li><img src="fotos/clientes/minsa.png" alt="Grupo MINSA" width="340" height="87" loading="lazy"></li>
+      <li><img src="fotos/clientes/almer.png" alt="ALMER" width="340" height="112" loading="lazy"></li>
+      <li><span>Citi Banamex</span></li>
+      <li><img src="fotos/clientes/etn.png" alt="ETN" width="340" height="98" loading="lazy"></li>
+      <li class="alto"><img src="fotos/clientes/century21-si-now.png" alt="Century 21 Si Now" width="239" height="200" loading="lazy"></li>
+      <li style="background:#013a71"><img src="fotos/clientes/denker.png" alt="Grupo Denker" width="340" height="89" loading="lazy"></li>
+      <li class="alto" style="background:#0a6ec3"><img src="fotos/clientes/virgo.png" alt="Grupo Virgo" width="235" height="200" loading="lazy"></li>
+      <li class="alto"><img src="fotos/clientes/viparmex.png" alt="Viparmex" width="281" height="200" loading="lazy"></li>
+      <li class="alto" style="background:#4bad32"><img src="fotos/clientes/farmacias-dg.png" alt="Farmacias DG" width="184" height="200" loading="lazy"></li>
+      <li class="alto" style="background:#292d30"><img src="fotos/clientes/birlos-internacionales.png" alt="Birlos Internacionales" width="249" height="200" loading="lazy"></li>
+    </ul>
     <div class="acciones">
       <a class="boton boton--wa" data-wa="EQUIPO. Hola Chelis, vi tu página y quiero información de talleres para mi empresa.">
         <svg class="icono-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-1.13.07-1.83-.11-.42-.11-.96-.29-1.66-.59-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2.01.9 2.16.07.14.12.31.02.5-.09.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.75 1.23 1.6 1.99 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
