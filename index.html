@@ -494,13 +494,12 @@ form .boton{width:100%;justify-content:center}
 #radio .guia .sub-seccion{margin-top:6px}
 .guia form{color:var(--tinta)}
 .clientes-titulo{margin-top:34px;font-weight:700;font-size:17px;color:var(--tinta)}
-.logos{list-style:none;margin:14px 0 34px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.logos li{height:104px;padding:14px 18px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--linea);border-radius:2px}
-.logos img{display:block;width:auto;height:auto;max-width:100%;max-height:46px;object-fit:contain}
+.logos{list-style:none;margin:14px 0 34px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.logos li{height:116px;padding:14px 18px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--linea);border-radius:2px}
+.logos img{display:block;width:auto;height:auto;max-width:100%;max-height:52px;object-fit:contain}
 .logos .alto{padding:8px 12px}
-.logos .alto img{max-height:84px}
-.logos span{font-weight:700;font-size:18px;color:var(--tinta);text-align:center}
-@media(max-width:900px){.logos{grid-template-columns:repeat(2,1fr);gap:10px}.logos li{height:92px;padding:12px 14px}.logos .alto img{max-height:74px}}
+.logos .alto img{max-height:96px}
+@media(max-width:600px){.logos{grid-template-columns:repeat(2,1fr);gap:10px}.logos li{height:92px;padding:12px 14px}.logos .alto img{max-height:74px}.logos li:last-child{grid-column:1/-1}}
 .empresas .acciones{margin-top:28px}
 .empresas-mas{margin-top:20px}
 .aliadas-linea{display:flex;align-items:center;gap:26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--linea);font-size:15px;color:var(--tinta-suave)}
@@ -822,7 +821,6 @@ fbq('track','PageView');
     <ul class="logos" aria-labelledby="clientes-titulo">
       <li><img src="fotos/clientes/minsa.png" alt="Grupo MINSA" width="340" height="87" loading="lazy"></li>
       <li><img src="fotos/clientes/almer.png" alt="ALMER" width="340" height="112" loading="lazy"></li>
-      <li><span>Citi Banamex</span></li>
       <li><img src="fotos/clientes/etn.png" alt="ETN" width="340" height="98" loading="lazy"></li>
       <li class="alto"><img src="fotos/clientes/century21-si-now.png" alt="Century 21 Si Now" width="239" height="200" loading="lazy"></li>
       <li style="background:#013a71"><img src="fotos/clientes/denker.png" alt="Grupo Denker" width="340" height="89" loading="lazy"></li>
