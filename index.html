@@ -372,6 +372,24 @@ form .boton{width:100%;justify-content:center}
 .boton--bienestar:hover{background:#E6C38C}
 @media(max-width:860px){.bienestar-aviso .envoltura{grid-template-columns:1fr}}
 
+/* ============ KIT LÍDER COACH GROW ============ */
+.kit{padding:84px 0;background:var(--bruma);border-top:1px solid var(--linea)}
+.kit .envoltura{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.kit-lista{list-style:none;margin-top:28px;border-top:1px solid var(--linea)}
+.kit-lista li{padding:13px 0;border-bottom:1px solid var(--linea);font-size:16px}
+.kit-lista span{display:block;font-size:15px;color:var(--tinta-suave)}
+.kit-para{margin-top:22px;font-size:15.5px;color:var(--tinta-suave)}
+.kit-compra{background:#fff;border:1px solid var(--linea);border-radius:2px;overflow:hidden}
+.kit-compra img{width:100%;height:auto}
+.kit-compra-texto{padding:28px 30px 30px}
+.kit-compra h3{font-family:var(--display);font-weight:600;font-size:24px;line-height:1.2;margin-bottom:10px}
+.kit-compra .boton{width:100%;justify-content:center;text-align:center;margin-top:20px}
+.boton--comprar{background:var(--pino);color:#fff}
+.boton--comprar:hover{background:#1f4036}
+.kit-seguro{font-size:14px;color:var(--tinta-suave);margin-top:12px;text-align:center}
+@media(max-width:900px){.kit{padding:60px 0}.kit .envoltura{grid-template-columns:1fr;gap:36px}}
+@media(max-width:560px){.kit-compra-texto{padding:24px 20px}}
+
 /* ============ LEMA Y RUTAS (etapa 1) ============ */
 .lema{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--tinta);margin:10px 0 0;max-width:34ch}
 .lema + .pregunta-caja{min-height:190px;margin-top:8px}
@@ -425,6 +443,7 @@ fbq('track','PageView');
       <a href="#servicios">Servicios</a>
       <a href="#perfil">Quién te acompaña</a>
       <a href="empresas.html">Empresas</a>
+      <a href="#kit-grow">Kit GROW</a>
       <a href="#radio">Radio</a>
       <a href="#materiales">PDF gratis</a>
       <a href="#equipo">Equipo</a>
@@ -649,6 +668,36 @@ fbq('track','PageView');
       <div class="aliada">
         <img src="fotos/strathegos.png" alt="Strathegos · Liderazgo integral" loading="lazy">
         <p><strong>Strathegos</strong> · Formalización organizacional para pequeñas y medianas empresas: estructura, procesos y gestión de personas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KIT LÍDER COACH GROW (venta) ================= -->
+<section class="kit" id="kit-grow">
+  <div class="envoltura">
+    <div>
+      <p class="etiqueta">Para quien dirige personas</p>
+      <h2 class="titulo-seccion">¿Todos vienen a preguntarte a ti?</h2>
+      <p class="bajada">El Kit Líder Coach GROW te guía para tener conversaciones de 20 minutos, para que tu equipo piense, proponga y se comprometa. Tú preguntas. La otra persona arma su plan.</p>
+      <!-- EDITA AQUÍ: lo que incluye el Kit -->
+      <ul class="kit-lista">
+        <li><strong>Guía del modelo GROW, paso a paso</strong><span>Meta, realidad, opciones y voluntad, con ejemplos y preguntas.</span></li>
+        <li><strong>Guion para una conversación de 20 minutos</strong><span>Qué hacer y qué decir, minuto a minuto, con un ejemplo completo.</span></li>
+        <li><strong>Ocho errores comunes del líder coach</strong><span>Y qué hacer en su lugar.</span></li>
+        <li><strong>7 formatos para imprimir</strong><span>Autodiagnóstico, meta SMART (clara, medible y con fecha), hoja de conversación, matriz de opciones, plan de acción, seguimiento de 4 semanas y banco de 40 preguntas.</span></li>
+      </ul>
+      <p class="kit-para"><strong>Es para ti si</strong> eres supervisor, coordinador o gerente, si tienes una pyme, o si en Recursos Humanos buscas una herramienta sencilla para tus líderes. No necesitas experiencia en coaching.</p>
+    </div>
+
+    <div class="kit-compra">
+      <img src="fotos/kit-grow.jpg" width="900" height="900" alt="Portada del Kit Líder Coach GROW: conversaciones que hacen crecer a tu equipo" loading="lazy">
+      <div class="kit-compra-texto">
+        <h3>Kit Líder Coach GROW</h3>
+        <p>PDF de 20 páginas, tamaño carta, listo para imprimir. Licencia individual: para ti y tu propio equipo.</p>
+        <!-- EDITA AQUÍ: enlace de pago. El precio no se escribe en la página: se ve en Hotmart. -->
+        <a class="boton boton--comprar" href="https://pay.hotmart.com/F108330423G" target="_blank" rel="noopener">Comprar en Hotmart</a>
+        <p class="kit-seguro">Ves el precio antes de pagar. Al confirmarse tu pago, Hotmart te da acceso al PDF.</p>
       </div>
     </div>
   </div>

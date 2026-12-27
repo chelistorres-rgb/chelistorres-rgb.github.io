@@ -514,6 +514,12 @@ form .boton{width:100%;justify-content:center}
 @media(max-width:1000px){.metodo{grid-template-columns:repeat(3,1fr)}.progs{grid-template-columns:1fr 1fr}.modalidades{grid-template-columns:1fr 1fr}}
 @media(max-width:820px){.niveles,.formatos,.complementos,.cotiza .envoltura{grid-template-columns:1fr}.linea-cab{grid-template-columns:1fr}.linea-foto img{aspect-ratio:16/7}.emp-cifras{grid-template-columns:1fr 1fr}.emp-galeria{grid-template-columns:1fr 1fr}.emp-sec,.cotiza{padding:60px 0}}
 @media(max-width:560px){.metodo,.progs,.modalidades,.cotiza .doble{grid-template-columns:1fr}}
+/* Kit GROW: aviso al final del catálogo */
+.kit-aviso{margin-top:36px;background:#fff;border:1px solid var(--linea);border-radius:2px;display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center;padding:24px}
+.kit-aviso img{width:100%;height:auto;border-radius:2px}
+.kit-aviso h3{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.25;color:var(--pino);margin:6px 0 8px}
+.kit-aviso p:not(.etiqueta){font-size:15.5px;color:var(--tinta-suave);margin-bottom:12px}
+@media(max-width:560px){.kit-aviso{grid-template-columns:1fr;gap:18px}.kit-aviso img{max-width:180px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Chelis Torres · Capacitación empresarial","url":"https://chelistorres.com.mx/empresas.html","image":"https://chelistorres.com.mx/fotos/accion-5.jpg","telephone":"+52 33 1397 4617","areaServed":["Guadalajara","Zapopan","Jalisco","México"],"description":"Capacitación empresarial, diagnóstico organizacional y programas de liderazgo, comunicación, bienestar laboral y ventas en Guadalajara y todo México.","founder":{"@type":"Person","name":"José Luis Torres Velázquez"}}
@@ -539,6 +545,7 @@ fbq('track','PageView');
       <a href="index.html#servicios">Servicios</a>
       <a href="index.html#perfil">Quién te acompaña</a>
       <a href="empresas.html">Empresas</a>
+      <a href="index.html#kit-grow">Kit GROW</a>
       <a href="index.html#radio">Radio</a>
       <a href="index.html#materiales">PDF gratis</a>
       <a href="index.html#equipo">Equipo</a>
@@ -747,6 +754,15 @@ fbq('track','PageView');
 <li class="prog"><div class="prog-cab"><span class="prog-cod">H-05</span><span class="prog-fmt prog-fmt--taller">Taller</span></div><h4>Hablar en Público con Impacto</h4><p class="prog-dur">8 h</p><p class="prog-res"><b>Resultado:</b> Presentaciones claras, estructuradas y memorables.</p><a class="enlace-cat" data-wa="🏢 EMPRESAS · Hola Chelis, quiero una cotización del programa H-05 «Hablar en Público con Impacto» para mi empresa.">Cotizar este programa →</a></li>
       </ul>
     </article>
+    <div class="kit-aviso">
+      <img src="fotos/kit-grow.jpg" width="900" height="900" alt="Portada del Kit Líder Coach GROW" loading="lazy">
+      <div>
+        <p class="etiqueta">Para empezar por tu cuenta</p>
+        <h3>Kit Líder Coach GROW, en PDF</h3>
+        <p>Un guion para conversar 20 minutos con cada persona de tu equipo, 7 formatos para imprimir y 40 preguntas. Licencia individual.</p>
+        <a class="enlace-cat" href="index.html#kit-grow">Ver qué incluye el kit →</a>
+      </div>
+    </div>
   </div>
 </section>
 
