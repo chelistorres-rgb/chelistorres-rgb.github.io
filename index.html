@@ -109,6 +109,9 @@ a{color:inherit}
 .menu a:hover{color:var(--pino)}
 .menu .boton{padding:11px 20px;font-size:15px}
 @media(max-width:1180px){ .menu a:not(.boton){font-size:14px} .menu{gap:14px} }
+/* Con "Kit GROW" el menú va más junto; en pantallas medianas ese enlace se oculta para no apretar el logo */
+@media(min-width:1181px){ .menu{gap:12px} .menu a:not(.boton){font-size:14px} .menu .boton{padding:11px 15px;font-size:14.5px} }
+@media(max-width:1180px){ .menu a.menu-kit{display:none} }
 @media(max-width:980px){ .menu a:not(.boton){display:none} }
 
 /* ============================================================
@@ -443,7 +446,7 @@ fbq('track','PageView');
       <a href="#servicios">Servicios</a>
       <a href="#perfil">Quién te acompaña</a>
       <a href="empresas.html">Empresas</a>
-      <a href="#kit-grow">Kit GROW</a>
+      <a class="menu-kit" href="#kit-grow">Kit GROW</a>
       <a href="#radio">Radio</a>
       <a href="#materiales">PDF gratis</a>
       <a href="#equipo">Equipo</a>
