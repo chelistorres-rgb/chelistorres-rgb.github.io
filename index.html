@@ -420,6 +420,12 @@ form .boton{width:100%;justify-content:center}
 .kit-compra .boton{width:100%;justify-content:center;text-align:center;margin-top:20px}
 .boton--comprar{background:var(--pino);color:#fff}
 .boton--comprar:hover{background:#1f4036}
+.kit-precio{font-family:var(--display);font-size:46px;line-height:1;color:var(--pino);margin-top:18px}
+.kit-precio small{font-family:var(--texto);font-size:15px;color:var(--tinta-suave)}
+.kit-entrega{margin-top:20px;padding-top:18px;border-top:1px solid var(--linea);font-size:15.5px}
+.kit-entrega ol{padding-left:20px;margin-top:8px}
+.kit-entrega li{margin-bottom:6px}
+.kit-entrega a{color:var(--pino);font-weight:700}
 .kit-seguro{font-size:14px;color:var(--tinta-suave);margin-top:12px;text-align:center}
 @media(max-width:900px){.kit{padding:60px 0}.kit .envoltura{grid-template-columns:1fr;gap:36px}}
 @media(max-width:560px){.kit-compra-texto{padding:24px 20px}}
@@ -840,9 +846,18 @@ fbq('track','PageView');
       <div class="kit-compra-texto">
         <h3>Kit Líder Coach GROW</h3>
         <p>PDF de 20 páginas, tamaño carta, listo para imprimir. Licencia individual: para ti y tu propio equipo.</p>
-        <!-- EDITA AQUÍ: enlace de pago. El precio no se escribe en la página: se ve en Hotmart. -->
-        <a class="boton boton--comprar" href="https://pay.hotmart.com/F108330423G" target="_blank" rel="noopener">Comprar en Hotmart</a>
-        <p class="kit-seguro">Ves el precio antes de pagar. Al confirmarse tu pago, Hotmart te da acceso al PDF.</p>
+        <!-- EDITA AQUÍ: precio y enlace de pago (si cambias el precio, cámbialo también en Mercado Pago) -->
+        <p class="kit-precio">$490 <small>MXN · pago único</small></p>
+        <a class="boton boton--comprar" href="https://mpago.la/1esnqcP" target="_blank" rel="noopener">Comprar el Kit</a>
+        <p class="kit-seguro">Pagas en Mercado Pago.</p>
+        <div class="kit-entrega">
+          <strong>Cómo recibes tu Kit</strong>
+          <ol>
+            <li>Haz tu pago y guarda el comprobante.</li>
+            <li><a data-wa="Hola Chelis, ya pagué el Kit Líder Coach GROW. Te mando mi comprobante. Mi correo es: ">Mándamelo por WhatsApp</a> junto con tu correo.</li>
+            <li>Te envío el PDF a ese correo el mismo día, de lunes a sábado.</li>
+          </ol>
+        </div>
       </div>
     </div>
   </div>
