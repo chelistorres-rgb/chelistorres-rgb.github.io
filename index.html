@@ -504,6 +504,13 @@ form .boton{width:100%;justify-content:center}
 .empresas-mas{margin-top:20px}
 .aliadas-linea{display:flex;align-items:center;gap:26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--linea);font-size:15px;color:var(--tinta-suave)}
 .aliadas-linea img{height:52px;width:auto;mix-blend-mode:multiply}
+.fisico{padding:48px 0;background:#DDE6DF}
+.fisico .envoltura{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.fisico .envoltura>div{max-width:62ch}
+.fisico h2{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.25;margin:8px 0 10px}
+.fisico-nota{margin-top:10px;font-size:14px;color:var(--tinta-suave)}
+.fisico .boton{flex:none}
+@media(max-width:760px){.fisico .envoltura{flex-direction:column;align-items:stretch;gap:24px}.fisico .boton{justify-content:center;text-align:center}}
 .equipo{padding:68px 0;background:var(--bruma);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
 .equipo .envoltura{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .equipo figure{aspect-ratio:16/10;overflow:hidden;border-radius:2px}
@@ -890,6 +897,19 @@ fbq('track','PageView');
       <!-- EDITA AQUÍ: el texto sobre tu equipo -->
       <p class="bajada">En la clínica Equilibra Mente comparto el trabajo con un equipo de colegas. Nos apoyamos para darte la mejor atención posible.</p>
     </div>
+  </div>
+</section>
+
+<!-- ================= BIENESTAR FÍSICO (Immunotec) ================= -->
+<section class="fisico" id="bienestar-fisico">
+  <div class="envoltura">
+    <div>
+      <p class="etiqueta">Bienestar físico</p>
+      <h2>Mi centro de bienestar Immunotec</h2>
+      <p>Soy consultor independiente de Immunotec. Aquí puedes conocer Immunocal y la Rutina de Bienestar de 30 días.</p>
+      <p class="fisico-nota">Immunocal no es un medicamento. Esta actividad es independiente de mis servicios de psicoterapia.</p>
+    </div>
+    <a class="boton boton--linea" href="bienestar.html">Conocer Immunotec →</a>
   </div>
 </section>
 
