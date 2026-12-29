@@ -671,7 +671,7 @@ fbq('track','PageView');
       <p class="entrada">Contratas, enseñas y a las seis semanas ya no llega. Aprende a cuidar los primeros 90 días de tu gente, paso a paso, aunque no seas psicólogo ni tengas un equipo grande de RH.</p>
       <div class="qp-accion">
         <a class="boton btn-curso" href="https://mpago.la/2B9PXvG" target="_blank" rel="noopener" data-compra="990" data-producto="Curso Que se queden" data-wa="🏢 EMPRESAS · Hola Chelis, quiero comprar el curso «Que se queden» ($990). ¿Me mandas el enlace de pago?">Comprar el curso · $990</a>
-        <p><b>Precio de lanzamiento hasta el 31 de enero de 2027.</b><br>Después, $1,290. Pago único, IVA incluido.</p>
+        <p class="q-oferta"><b>Precio de lanzamiento hasta el 31 de enero de 2027.</b><br>Después, $1,290. Pago único, IVA incluido.</p>
       </div>
     </div>
     <img src="fotos/que-se-queden.jpg" width="900" height="900" alt="Portada del curso Que se queden: inducción y retención en los primeros 90 días">
@@ -824,7 +824,22 @@ fbq('track','PageView');
    Ejemplo:  const PAGO_CURSO = "https://mpago.la/xxxxxxx";
    Mientras esté vacío, el botón de compra abre tu WhatsApp.
    ================================================================== */
-const PAGO_CURSO = "https://mpago.la/2B9PXvG";
+const PAGO_LANZAMIENTO = "https://mpago.la/2B9PXvG";
+// Enlace de $1,290. El 1 de febrero de 2027 la página cambia sola a este precio y a este enlace.
+const PAGO_NORMAL = "https://mpago.la/347Y1cX";
+const YA_SUBIO = new Date() >= new Date('2027-02-01T00:00:00-06:00');
+const PAGO_CURSO = YA_SUBIO ? PAGO_NORMAL : PAGO_LANZAMIENTO;
+const PRECIO_CURSO = YA_SUBIO ? '$1,290' : '$990';
+if (YA_SUBIO) {
+  document.querySelector('.q-precio').firstChild.textContent = '$1,290 ';
+  document.querySelector('.q-oferta').textContent = 'Pago único, IVA incluido.';
+  document.querySelector('.q-luego').textContent = 'Pago único.';
+  document.querySelectorAll('.btn-curso').forEach(b => {
+    b.dataset.compra = '1290';
+    b.dataset.wa = b.dataset.wa.replace('$990', '$1,290');
+    b.textContent = 'Comprar el curso · $1,290';
+  });
+}
 
 const WA_NUM = "523313974617";
 // Abre y cierra el menú en celular
@@ -844,7 +859,7 @@ if (botonMenu) {
 if (PAGO_CURSO) document.querySelectorAll('.btn-curso').forEach(b => {
   b.removeAttribute('data-wa');
   b.href = PAGO_CURSO; b.target = '_blank'; b.rel = 'noopener';
-  b.textContent = 'Comprar el curso · $990';
+  b.textContent = 'Comprar el curso · ' + PRECIO_CURSO;
 });
 document.querySelectorAll('[data-wa]').forEach(el => {
   el.setAttribute('href', 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(el.dataset.wa));

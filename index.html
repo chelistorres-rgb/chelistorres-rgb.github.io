@@ -921,6 +921,12 @@ fbq('track','PageView');
       </ul>
       <div class="cursorh-pie">
         <p class="cursorh-precio">$990 <small>MXN · IVA incluido · hasta el 31 de enero</small></p>
+<script>
+// El 1 de febrero de 2027 el precio del curso cambia solo a $1,290.
+if (new Date() >= new Date('2027-02-01T00:00:00-06:00')) {
+  document.querySelector('.cursorh-precio').innerHTML = '$1,290 <small>MXN · IVA incluido</small>';
+}
+</script>
         <a class="boton boton--curso" href="que-se-queden.html">Ver el curso</a>
       </div>
     </div>
