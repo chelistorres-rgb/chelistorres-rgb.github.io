@@ -549,6 +549,30 @@ form .boton{width:100%;justify-content:center}
 }
 @media(max-width:700px){.menu .boton{display:none}}
 /* ============ CURSO QUE SE QUEDEN: franja con enlace a su página ============ */
+.dentro{margin-top:26px}
+.dentro a{display:block}
+.dentro img{width:100%;max-width:none!important;height:auto;border:1px solid var(--linea);border-radius:2px;display:block}
+.dentro figcaption{font-size:14px;color:var(--tinta-suave);margin-top:8px}
+.aclara{font-size:14.5px;line-height:1.5;color:var(--tinta-suave);margin-top:12px}
+.aclara b{color:var(--tinta)}
+/* ===== Cursos y herramientas ===== */
+.cursos{padding:84px 0;background:var(--niebla);border-top:1px solid var(--linea)}
+.cursos .titulo-seccion{max-width:24ch}
+.cursos-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:36px}
+.cu{background:#fff;border:1px solid var(--linea);border-radius:2px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:92px}
+.cu>img{width:100%;aspect-ratio:2/1;height:auto;object-fit:cover;object-position:center 12%}
+.cu-cuerpo{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.cu h3{font-family:var(--display);font-weight:600;font-size:25px;line-height:1.2;margin:4px 0 8px}
+.cu-cuerpo p{font-size:16px;color:var(--tinta-suave)}
+.cu-cuerpo .etiqueta{font-size:13px;color:var(--laton-texto)}
+.cu-cuerpo .cu-precio{font-family:var(--display);font-size:34px;line-height:1.15;color:var(--pino);margin-top:auto;padding-top:16px}
+.cu-precio small{display:block;font-family:var(--texto);font-size:14px;color:var(--tinta-suave)}
+.cu-desde{font-family:var(--texto);font-size:15px;color:var(--tinta-suave)}
+.cu-cuerpo .cu-nota{font-size:14.5px;margin:8px 0 18px}
+.cu .boton{align-self:flex-start}
+.cursos-pie{margin-top:26px;font-size:15.5px;color:var(--tinta-suave)}
+.cursos-pie a{color:var(--pino);font-weight:700}
+@media(max-width:820px){.cursos{padding:48px 0}.cursos-grid{grid-template-columns:1fr;gap:18px}.cu-cuerpo{padding:20px}.cu .boton{align-self:stretch;justify-content:center}}
 .cursorh{padding:84px 0;background:var(--niebla);border-top:1px solid var(--linea)}
 .emp-sec + .cursorh{background:var(--bruma);border-bottom:1px solid var(--linea)}
 .cursorh .envoltura{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
@@ -582,7 +606,8 @@ fbq('track','PageView');
     <a href="#" class="marca-logo"><img src="fotos/logo-recorte.png" alt="Chelis Torres · Transformación humana y organizacional"></a>
     <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav class="menu" id="menu">
-      <a href="#servicios">Consulta y cursos</a>
+      <a href="#servicios">Consulta</a>
+      <a href="#cursos">Cursos</a>
       <a href="empresas.html">Empresas</a>
       <a class="menu-kit" href="#kit-grow">Kit GROW</a>
       <a href="#perfil">Quién te acompaña</a>
@@ -649,7 +674,7 @@ fbq('track','PageView');
       </article>
       <article class="tr">
         <div class="tr-foto"><img src="fotos/cursos.jpg" alt="Chelis Torres explicando un tema a un grupo" loading="lazy"></div>
-        <div class="tr-cuerpo"><h3>Cursos y recursos</h3><p>Cursos en grupo pequeño para practicar habilidades en tu vida diaria, y guías gratuitas en PDF.</p><a class="tr-cta" data-wa="CURSO. Hola Chelis, quiero saber las fechas del próximo curso.">Ver próximas fechas <span>→</span></a></div>
+        <div class="tr-cuerpo"><h3>Cursos y recursos</h3><p>Material para que tu gente se quede, tus jefes acompañen y tu empresa tenga orden. Para aplicar a tu ritmo. También guías gratis en PDF.</p><a class="tr-cta" href="#cursos">Ver cursos y precios <span>→</span></a></div>
       </article>
     </div>
   </div>
@@ -866,6 +891,69 @@ fbq('track','PageView');
   </div>
 </section>
 
+<!-- ================= CURSOS Y HERRAMIENTAS ================= -->
+<!-- EDITA AQUÍ: el orden es diagnóstico, ingreso, jefes y orden interno. Si cambia un precio, cámbialo también en su página. -->
+<section class="cursos" id="cursos">
+  <div class="envoltura">
+    <p class="etiqueta">Cursos y herramientas para tu empresa</p>
+    <h2 class="titulo-seccion">Primero conoce qué pasa. Después cuida a quien llega.</h2>
+    <p class="bajada">Este es el orden que te recomiendo. Puedes empezar por el que hoy te haga más falta.</p>
+    <div class="cursos-grid">
+      <article class="cu">
+        <img src="fotos/tema-diagnostico.jpg" width="1200" height="800" alt="Una consultora presenta resultados a la dirección de una empresa" loading="lazy">
+        <div class="cu-cuerpo">
+          <p class="etiqueta">1 · Saber dónde estás</p>
+          <h3>Diagnóstico de tu empresa</h3>
+          <p>Empieza con el Exprés, de 10 minutos. Si quieres ir a fondo, el Completo incluye mi análisis y una sesión de 1 hora.</p>
+          <p class="cu-precio">Sin costo <small>Diagnóstico Exprés</small></p>
+          <p class="cu-nota">Completo + NOM-035: $4,616.80 con IVA.</p>
+          <a class="boton boton--curso" href="empresas.html#diagnostico">Ver diagnósticos</a>
+        </div>
+      </article>
+      <article class="cu" id="curso-que-se-queden">
+        <img src="fotos/tema-que-se-queden.jpg" width="1200" height="800" alt="Un jefe recibe a una trabajadora nueva en su primer día" loading="lazy">
+        <div class="cu-cuerpo">
+          <p class="etiqueta">2 · El ingreso</p>
+          <h3>Que se queden</h3>
+          <p>¿Contratas y a las seis semanas ya no llega? Aprende a cuidar los primeros 90 días de tu gente, paso a paso.</p>
+          <p class="cu-precio cursorh-precio">$990 <small>MXN · IVA incluido · hasta el 31 de enero</small></p>
+<script>
+// El 1 de febrero de 2027 el precio del curso cambia solo a $1,290.
+if (new Date() >= new Date('2027-02-01T00:00:00-06:00')) {
+  document.querySelector('.cursorh-precio').innerHTML = '$1,290 <small>MXN · IVA incluido</small>';
+}
+</script>
+          <p class="cu-nota">Manual, formatos y presentaciones. No incluye videos.</p>
+          <a class="boton boton--curso" href="que-se-queden.html">Ver el curso</a>
+        </div>
+      </article>
+      <article class="cu">
+        <img src="fotos/tema-kit-grow.jpg" width="1200" height="800" alt="Un jefe escucha a una colaboradora en una conversación uno a uno" loading="lazy">
+        <div class="cu-cuerpo">
+          <p class="etiqueta">3 · Jefes que acompañan</p>
+          <h3>Kit Líder Coach GROW</h3>
+          <p>Un guion para conversar 20 minutos con cada persona de tu equipo, y que salga con su propio plan.</p>
+          <p class="cu-precio">$490 <small>MXN · IVA incluido</small></p>
+          <p class="cu-nota">Guía y 7 formatos en PDF. No incluye videos.</p>
+          <a class="boton boton--curso" href="#kit-grow">Ver el kit</a>
+        </div>
+      </article>
+      <article class="cu">
+        <img src="fotos/tema-ordena.jpg" width="1200" height="800" alt="La dueña de una panadería revisa con su equipo quién hace qué" loading="lazy">
+        <div class="cu-cuerpo">
+          <p class="etiqueta">4 · Orden interno</p>
+          <h3>Ordena tu empresa en 8 pasos</h3>
+          <p>Quién hace qué, quién decide qué y cómo se hace lo importante. También puedes llevarte solo los formatos y el Tablero.</p>
+          <p class="cu-precio"><span class="cu-desde">Desde</span> $452.40 <small>MXN · IVA incluido</small></p>
+          <p class="cu-nota">Manual, formatos y Tablero en Excel. No incluye videos.</p>
+          <a class="boton boton--curso" href="empresas.html#kit-formatos">Ver opciones</a>
+        </div>
+      </article>
+    </div>
+    <p class="cursos-pie">En los materiales tienes 7 días para pedir tu reembolso, y factura si la requieres. ¿Buscas un curso en grupo? <a data-wa="CURSO. Hola Chelis, quiero saber las fechas del próximo curso.">Pregunta por las próximas fechas</a>.</p>
+  </div>
+</section>
+
 <!-- ================= KIT LÍDER COACH GROW (venta) ================= -->
 <section class="kit" id="kit-grow">
   <div class="envoltura">
@@ -881,6 +969,7 @@ fbq('track','PageView');
         <li><strong>7 formatos para imprimir</strong><span>Autodiagnóstico, meta SMART (clara, medible y con fecha), hoja de conversación, matriz de opciones, plan de acción, seguimiento de 4 semanas y banco de 40 preguntas.</span></li>
       </ul>
       <p class="kit-para"><strong>Es para ti si</strong> eres supervisor, coordinador o gerente, si tienes una pyme, o si en Recursos Humanos buscas una herramienta sencilla para tus líderes. No necesitas experiencia en coaching.</p>
+      <figure class="dentro"><a href="fotos/dentro-kit-grow.jpg" target="_blank" rel="noopener"><img src="fotos/dentro-kit-grow.jpg" width="1500" height="1000" alt="Dos páginas del Kit GROW: el guion de 20 minutos y el autodiagnóstico del líder coach" loading="lazy"></a><figcaption>Así se ve por dentro. Toca la imagen para verla en grande.</figcaption></figure>
     </div>
 
     <div class="kit-compra">
@@ -889,9 +978,10 @@ fbq('track','PageView');
         <h3>Kit Líder Coach GROW</h3>
         <p>PDF de 20 páginas, tamaño carta, listo para imprimir. Licencia individual: para ti y tu propio equipo.</p>
         <!-- EDITA AQUÍ: precio y enlace de pago (si cambias el precio, cámbialo también en Mercado Pago) -->
-        <p class="kit-precio">$490 <small>MXN · pago único</small></p>
-        <a class="boton boton--comprar" href="https://mpago.la/1esnqcP" target="_blank" rel="noopener">Comprar el Kit</a>
-        <p class="kit-seguro">Pagas en Mercado Pago.</p>
+        <p class="kit-precio">$490 <small>MXN · IVA incluido · pago único</small></p>
+        <a class="boton boton--comprar" data-compra="490" data-producto="Kit Lider Coach GROW" href="https://mpago.la/1esnqcP" target="_blank" rel="noopener">Comprar el Kit</a>
+        <p class="aclara"><b>Guía y formatos en PDF para aplicar a tu ritmo. No incluye videos.</b> Tienes 7 días para pedir tu reembolso.</p>
+        <p class="aclara">Pagas en Mercado Pago. Con factura si la requieres.</p>
         <div class="kit-entrega">
           <strong>Cómo recibes tu Kit</strong>
           <ol>
@@ -900,34 +990,6 @@ fbq('track','PageView');
             <li>¿Pasaron 30 minutos y no lo ves? Revisa «Spam» o <a data-wa="Hola Chelis, ya pagué el Kit Líder Coach GROW y no me ha llegado el correo. Mi número de operación es: ">escríbeme por WhatsApp</a>.</li>
           </ol>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CURSO QUE SE QUEDEN ================= -->
-<!-- EDITA AQUÍ: si cambia el precio, cámbialo también en que-se-queden.html -->
-<section class="cursorh" id="curso-que-se-queden">
-  <div class="envoltura">
-    <a href="que-se-queden.html"><img src="fotos/que-se-queden.jpg" width="900" height="900" alt="Portada del curso Que se queden: inducción y retención en los primeros 90 días" loading="lazy"></a>
-    <div>
-      <p class="etiqueta">Curso para Recursos Humanos y dueños de pyme</p>
-      <h2 class="titulo-seccion">¿Contratas y a las seis semanas ya no llega?</h2>
-      <p class="bajada">«Que se queden» te enseña, paso a paso, a cuidar los primeros 90 días de tu gente. Con herramientas de psicología explicadas en palabras sencillas.</p>
-      <ul>
-        <li>Manual con 7 módulos y ejemplos</li>
-        <li>16 formatos en Word y herramientas en Excel</li>
-        <li>Taller para tus jefes y presentación para Dirección</li>
-      </ul>
-      <div class="cursorh-pie">
-        <p class="cursorh-precio">$990 <small>MXN · IVA incluido · hasta el 31 de enero</small></p>
-<script>
-// El 1 de febrero de 2027 el precio del curso cambia solo a $1,290.
-if (new Date() >= new Date('2027-02-01T00:00:00-06:00')) {
-  document.querySelector('.cursorh-precio').innerHTML = '$1,290 <small>MXN · IVA incluido</small>';
-}
-</script>
-        <a class="boton boton--curso" href="que-se-queden.html">Ver el curso</a>
       </div>
     </div>
   </div>
@@ -1183,6 +1245,8 @@ if (formPdf) {
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href*="wa.me"]');
   if (a && window.fbq) fbq('track', 'Contact');
+  const b = e.target.closest('[data-compra]');
+  if (b && window.fbq) fbq('track', 'InitiateCheckout', {value: parseFloat(b.dataset.compra), currency: 'MXN', content_name: b.dataset.producto});
 });
 ['formulario','form-pdf'].forEach(id => {
   const f = document.getElementById(id);
