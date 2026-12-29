@@ -823,6 +823,8 @@ fbq('track','PageView');
         <select id="pdf-tema" name="pdf-tema">
           <!-- EDITA AQUÍ: agrega o quita temas, uno por línea -->
           <option>Autodiagnóstico de los primeros 90 días (para empresas)</option>
+          <!-- Con data-desde, el tema aparece solo cuando llega ese día y esa hora (centro de México) -->
+          <option data-desde="2027-01-04T08:00:00-06:00">¿Cuándo se fue de verdad? Por qué la gente nueva se va antes de 90 días</option>
           <option>El diciembre de los demás: la trampa de la comparación en redes</option>
           <option>Hablar de dinero en diciembre sin pelear</option>
           <option>Cierre de año sin burnout</option>
@@ -1212,6 +1214,10 @@ document.querySelectorAll('.programa[data-desde]').forEach(p => {
   if (Date.now() >= Date.parse(p.dataset.desde)) p.hidden = false;
 });
 document.querySelectorAll('.programa:not([hidden])').forEach((p, i) => { if (i > 2) p.hidden = true; });
+
+document.querySelectorAll('#pdf-tema option[data-desde]').forEach(o => {
+  if (Date.now() < Date.parse(o.dataset.desde)) o.remove();
+});
 
 // 5. El formulario se convierte en un mensaje de WhatsApp
 const formulario = document.getElementById('formulario');
