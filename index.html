@@ -548,6 +548,19 @@ form .boton{width:100%;justify-content:center}
   .aliadas-linea img{height:40px}
 }
 @media(max-width:700px){.menu .boton{display:none}}
+/* ============ CURSO QUE SE QUEDEN: franja con enlace a su página ============ */
+.cursorh{padding:84px 0;background:var(--niebla);border-top:1px solid var(--linea)}
+.emp-sec + .cursorh{background:var(--bruma);border-bottom:1px solid var(--linea)}
+.cursorh .envoltura{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.cursorh img{width:100%;height:auto;border-radius:2px;border:1px solid var(--linea)}
+.cursorh ul{list-style:none;margin:22px 0 0;border-top:1px solid var(--linea)}
+.cursorh li{padding:11px 0;border-bottom:1px solid var(--linea);font-size:16px}
+.cursorh-pie{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:26px}
+.cursorh-precio{font-family:var(--display);font-size:38px;line-height:1.1;color:var(--pino)}
+.cursorh-precio small{display:block;font-family:var(--texto);font-size:14px;color:var(--tinta-suave)}
+.boton--curso{background:var(--pino);color:#fff}
+.boton--curso:hover{background:#1f4036}
+@media(max-width:820px){.cursorh{padding:60px 0}.cursorh .envoltura{grid-template-columns:1fr;gap:32px}.cursorh img{max-width:380px}}
 </style>
 <!-- Píxel de Meta (Píxel de Jose Luis Torres) -->
 <script>
@@ -784,6 +797,7 @@ fbq('track','PageView');
         <label for="pdf-tema">¿Qué guía quieres recibir?</label>
         <select id="pdf-tema" name="pdf-tema">
           <!-- EDITA AQUÍ: agrega o quita temas, uno por línea -->
+          <option>Autodiagnóstico de los primeros 90 días (para empresas)</option>
           <option>El diciembre de los demás: la trampa de la comparación en redes</option>
           <option>Hablar de dinero en diciembre sin pelear</option>
           <option>Cierre de año sin burnout</option>
@@ -886,6 +900,28 @@ fbq('track','PageView');
             <li>¿Pasaron 30 minutos y no lo ves? Revisa «Spam» o <a data-wa="Hola Chelis, ya pagué el Kit Líder Coach GROW y no me ha llegado el correo. Mi número de operación es: ">escríbeme por WhatsApp</a>.</li>
           </ol>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURSO QUE SE QUEDEN ================= -->
+<!-- EDITA AQUÍ: si cambia el precio, cámbialo también en que-se-queden.html -->
+<section class="cursorh" id="curso-que-se-queden">
+  <div class="envoltura">
+    <a href="que-se-queden.html"><img src="fotos/que-se-queden.jpg" width="900" height="900" alt="Portada del curso Que se queden: inducción y retención en los primeros 90 días" loading="lazy"></a>
+    <div>
+      <p class="etiqueta">Curso para Recursos Humanos y dueños de pyme</p>
+      <h2 class="titulo-seccion">¿Contratas y a las seis semanas ya no llega?</h2>
+      <p class="bajada">«Que se queden» te enseña, paso a paso, a cuidar los primeros 90 días de tu gente. Con herramientas de psicología explicadas en palabras sencillas.</p>
+      <ul>
+        <li>Manual con 7 módulos y ejemplos</li>
+        <li>16 formatos en Word y herramientas en Excel</li>
+        <li>Taller para tus jefes y presentación para Dirección</li>
+      </ul>
+      <div class="cursorh-pie">
+        <p class="cursorh-precio">$990 <small>MXN · IVA incluido · hasta el 31 de enero</small></p>
+        <a class="boton boton--curso" href="que-se-queden.html">Ver el curso</a>
       </div>
     </div>
   </div>
