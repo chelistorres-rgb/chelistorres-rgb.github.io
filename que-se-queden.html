@@ -13,26 +13,23 @@
 <meta property="og:description" content="Curso para RH: cuida los primeros 90 días de tu gente. Manual, 16 formatos, Excel y presentaciones con herramientas de psicología.">
 <meta property="og:url" content="https://chelistorres.com.mx/que-se-queden.html">
 <meta property="og:image" content="https://chelistorres.com.mx/fotos/que-se-queden.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    PALETA Y TIPOGRAFÍA — cambia un color aquí y cambia en toda la página
    ============================================================ */
 :root{
-  --niebla:#E6E9E3;      /* fondo general */
-  --bruma:#F7F8F5;       /* tarjetas */
-  --tinta:#17231F;       /* texto principal */
-  --tinta-suave:#4C5B55; /* texto secundario */
-  --pino:#2A5347;        /* color de marca, secciones oscuras */
-  --laton:#A97430;       /* acento, se usa poco a propósito */
-  --laton-texto:#80551E; /* el mismo acento, más oscuro, para letras pequeñas */
-  --wa:#0F7D41;          /* verde de WhatsApp */
-  --linea:#C9CFC5;
+  --niebla:#ffffff;      /* fondo general */
+  --bruma:#f6f4ee;       /* tarjetas */
+  --tinta:#203039;       /* texto principal */
+  --tinta-suave:#516067; /* texto secundario */
+  --pino:#245f53;        /* color de marca, secciones oscuras */
+  --laton:#ab8b59;       /* acento, se usa poco a propósito */
+  --laton-texto:#745a30; /* el mismo acento, más oscuro, para letras pequeñas */
+  --wa:#245f53;          /* verde de WhatsApp */
+  --linea:#d9dfdc;
 
-  --display:'Spectral', Georgia, serif;
-  --texto:'Karla', system-ui, -apple-system, sans-serif;
+  --display:Arial,'Helvetica Neue',Helvetica,sans-serif;
+  --texto:Arial,'Helvetica Neue',Helvetica,sans-serif;
 
   --ancho:1120px;
 }
@@ -630,6 +627,82 @@ form .boton{width:100%;justify-content:center}
 .q-gratis a{color:var(--pino);font-weight:700}
 @media(max-width:900px){.qp{padding:48px 0 60px}.qp .envoltura,.q-dos,.q-compra{grid-template-columns:1fr;gap:36px}.qp img{max-width:360px}.q-sec{padding:56px 0}.hpec{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.hpec,.q-para{grid-template-columns:1fr}.hpec li{padding:16px 0;border-bottom:1px solid var(--linea)}.q-para{gap:26px}.modulos li{grid-template-columns:40px 1fr;gap:4px 14px}.modulos span{grid-column:2}.q-autor{grid-template-columns:1fr;gap:20px}.q-caja{padding:26px 20px}}
+
+/* ============================================================
+   DISEÑO EJECUTIVO (dic 2026): azul marino, verde bosque, marfil y bronce.
+   Va al final porque ajusta las reglas de arriba.
+   ============================================================ */
+:root{--marino:#142d3a;--bosque-osc:#19483f;--marfil:#f6f4ee;--arena:#dcc6a5;--salvia:#e4eee8}
+body{font-size:16px;line-height:1.6}
+html{scroll-padding-top:96px}
+.envoltura{max-width:1288px}
+h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
+.etiqueta{font-size:13px;letter-spacing:.04em;text-transform:none;color:var(--pino)}
+.titulo-seccion,.cotiza h2{font-weight:700;font-size:clamp(30px,3.2vw,46px);line-height:1.13;letter-spacing:-.036em;color:var(--marino);margin:12px 0 16px}
+.emp-sec .titulo-seccion{max-width:22ch}
+.bajada{font-size:18px;max-width:62ch}
+.boton{font-size:15px;padding:14px 22px;border-radius:3px;line-height:1.35;border:1px solid transparent}
+.boton:hover{transform:none}
+.boton--wa:hover,.boton--curso:hover{background:var(--bosque-osc)}
+.boton--linea{border:1px solid var(--pino)}
+.boton--linea:hover{color:#fff}
+
+/* barra superior */
+.barra{background:#fff;backdrop-filter:none}
+.barra .envoltura{min-height:88px}
+.menu{gap:22px}
+.menu a:not(.boton){font-size:14px;font-weight:700;color:#49565a}
+.menu a:not(.boton):hover{color:var(--pino)}
+.menu .boton{font-size:14px}
+@media(min-width:1141px){
+  .menu a:not(.boton){padding:33px 0 30px;border-bottom:3px solid transparent}
+  .menu a:not(.boton):hover,.menu a[aria-current="page"]:not(.boton){color:var(--pino);border-color:var(--pino)}
+}
+.menu-boton{color:var(--marino);border:1px solid var(--linea);border-radius:3px;font-size:15px}
+
+/* portada del curso */
+.qp{background:var(--marino);padding:0}
+.qp .envoltura{max-width:none;padding:0;grid-template-columns:55% 45%;gap:0;align-items:stretch;min-height:590px}
+.qp .envoltura>div{padding:60px 60px 56px max(24px,calc((100vw - 1240px)/2));align-self:center}
+.qp .etiqueta{color:var(--arena)}
+.qp h1{font-weight:700;font-size:clamp(42px,5.4vw,74px);line-height:1.04;letter-spacing:-.04em;margin:14px 0 20px}
+.qp .entrada{font-size:18px;line-height:1.6;color:#edf1f0;max-width:54ch}
+.qp img{height:100%;object-fit:cover;object-position:50% 40%;border-radius:0}
+.qp .boton{background:var(--salvia);color:var(--bosque-osc)}
+.qp .boton:hover{background:#fff}
+/* secciones */
+.q-sec{padding:84px 0}
+.q-sec--clara{border:0}
+.q-grande{font-family:Georgia,serif;font-style:italic;color:var(--bosque-osc)}
+.hpec{border-top:0;gap:22px}
+.hpec li{border-top:2px solid var(--laton);padding:18px 0 6px}
+.hpec b{font-size:19px;color:var(--bosque-osc)}
+.hpec span{font-family:Georgia,serif}
+.modulos i{font-size:28px;color:#876a43}
+.modulos b{color:var(--marino)}
+.q-lista strong{color:var(--marino)}
+.q-caja{border-radius:0;border-top:4px solid var(--marino);box-shadow:0 14px 34px rgba(20,45,58,.13)}
+.q-caja h3{font-weight:700;color:var(--marino)}
+.q-precio{font-weight:700;letter-spacing:-.04em;color:var(--marino)}
+.q-precio small{font-weight:400;letter-spacing:0}
+.q-caja .boton:hover{background:var(--bosque-osc)}
+.q-para>div{background:#f3f6f5;padding:28px 30px;border-top:3px solid var(--pino)}
+.q-para>div+div{border-top-color:var(--laton)}
+.q-para h3{color:var(--marino);font-size:20px}
+.q-autor{grid-template-columns:320px 1fr;gap:54px}
+.q-autor img{width:320px;height:320px;border-radius:0}
+.dentro img{border-radius:0}
+.pie{background:#102631}
+.pie-marca{font-weight:700}
+.wa-fijo{background:rgba(255,255,255,.96)}
+@media(max-width:900px){
+  .qp{padding:0}
+  .qp .envoltura{grid-template-columns:1fr;gap:0;min-height:0}
+  .qp .envoltura>div{padding:44px 24px}
+  .qp img{max-width:none;height:auto;aspect-ratio:3/2}
+  .q-sec{padding:58px 0}
+}
+@media(max-width:620px){.hpec{gap:6px}.hpec li{border-bottom:0;padding:16px 0}.q-autor{grid-template-columns:1fr;gap:24px}.q-autor img{width:100%;height:auto;aspect-ratio:1/1}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Chelis Torres · Capacitación empresarial","url":"https://chelistorres.com.mx/que-se-queden.html","image":"https://chelistorres.com.mx/fotos/accion-5.jpg","telephone":"+52 33 1397 4617","areaServed":["Guadalajara","Zapopan","Jalisco","México"],"description":"Capacitación empresarial, diagnóstico organizacional y programas de liderazgo, comunicación, bienestar laboral y ventas en Guadalajara y todo México.","founder":{"@type":"Person","name":"José Luis Torres Velázquez"}}

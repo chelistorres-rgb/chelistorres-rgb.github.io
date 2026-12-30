@@ -39,17 +39,14 @@
 ]}
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  --niebla:#E6E9E3; --bruma:#F7F8F5; --tinta:#17231F; --tinta-suave:#4C5B55;
-  --pino:#2A5347; --laton:#A97430; --wa:#128C4A; --linea:#C9CFC5;
+  --niebla:#ffffff; --bruma:#f6f4ee; --tinta:#203039; --tinta-suave:#516067;
+  --pino:#245f53; --laton:#ab8b59; --wa:#245f53; --linea:#d9dfdc;
   --azul:#1F3F8F;   /* azul Immunocal, solo como acento */
-  --display:'Spectral', Georgia, serif;
-  --texto:'Karla', system-ui, -apple-system, sans-serif;
+  --display:Arial,'Helvetica Neue',Helvetica,sans-serif;
+  --texto:Arial,'Helvetica Neue',Helvetica,sans-serif;
   --ancho:1120px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -237,6 +234,119 @@ details p{padding:0 18px 16px;font-size:15.5px;color:var(--tinta-suave)}
 .negocio-mini h2{font-size:28px;color:#fff;margin-bottom:6px}
 .negocio-mini p{font-size:15px;color:#b9c2bc;max-width:640px}
 .negocio-mini small{display:block;font-size:12px;opacity:.7;margin-top:8px}
+
+/* ============================================================
+   DISEÑO EJECUTIVO (dic 2026): azul marino, verde bosque, marfil y bronce.
+   Va al final porque ajusta las reglas de arriba.
+   ============================================================ */
+:root{--laton-texto:#745a30;--marino:#142d3a;--bosque-osc:#19483f;--marfil:#f6f4ee;--arena:#dcc6a5;--salvia:#e4eee8}
+body{font-size:16px;line-height:1.6}
+html{scroll-padding-top:96px}
+.envoltura{max-width:1288px}
+h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
+.etiqueta{font-size:13px;letter-spacing:.04em;text-transform:none;color:var(--pino)}
+.titulo-seccion,.cotiza h2{font-weight:700;font-size:clamp(30px,3.2vw,46px);line-height:1.13;letter-spacing:-.036em;color:var(--marino);margin:12px 0 16px}
+.emp-sec .titulo-seccion{max-width:22ch}
+.bajada{font-size:18px;max-width:62ch}
+.boton{font-size:15px;padding:14px 22px;border-radius:3px;line-height:1.35;border:1px solid transparent}
+.boton:hover{transform:none}
+.boton--wa:hover,.boton--curso:hover{background:var(--bosque-osc)}
+.boton--linea{border:1px solid var(--pino)}
+.boton--linea:hover{color:#fff}
+
+/* barra superior */
+.barra{background:#fff;backdrop-filter:none}
+.barra .envoltura{min-height:88px}
+.menu{gap:22px}
+.menu a:not(.boton){font-size:14px;font-weight:700;color:#49565a}
+.menu a:not(.boton):hover{color:var(--pino)}
+.menu .boton{font-size:14px}
+@media(min-width:1141px){
+  .menu a:not(.boton){padding:33px 0 30px;border-bottom:3px solid transparent}
+  .menu a:not(.boton):hover,.menu a[aria-current="page"]:not(.boton){color:var(--pino);border-color:var(--pino)}
+}
+.menu-boton{color:var(--marino);border:1px solid var(--linea);border-radius:3px;font-size:15px}
+
+/* portada */
+.barra .envoltura{height:auto}
+.volver{font-size:16px}
+.portada{padding:0;background:var(--marino);color:#fff}
+.portada .envoltura{max-width:none;padding:0;grid-template-columns:58% 42%;gap:0;align-items:stretch;min-height:560px}
+.portada .envoltura>div:first-child{padding:60px 60px 56px max(24px,calc((100vw - 1240px)/2));align-self:center}
+.portada .etiqueta,.habitos .etiqueta{color:var(--arena)!important}
+.portada h1{font-weight:700;font-size:clamp(36px,4.3vw,60px);line-height:1.08;letter-spacing:-.038em;margin:16px 0 20px}
+.portada h1 em{font-style:normal;color:#d5e9df}
+.portada .sub{color:#edf1f0;font-size:18px}
+.historia{font-family:Georgia,serif;color:#fff}
+.historia span{color:#c5d1d3}
+.portada .boton--pino{background:var(--salvia);color:var(--bosque-osc)}
+.portada .boton--pino:hover{background:#fff}
+.portada .boton--linea{color:#fff;border-color:#b4c7c6}
+.portada .boton--linea:hover{background:rgba(255,255,255,.12)}
+.cifras{background:var(--bosque-osc);border-radius:0;padding:56px 52px;align-content:center;gap:40px 30px}
+.cifra strong{font-weight:700;letter-spacing:-.04em;font-size:clamp(44px,4.6vw,64px);color:#fff}
+.cifra span{display:block;font-size:15px;margin-top:8px}
+.cifras .fuente{font-size:13px;opacity:.85}
+/* secciones */
+section{padding:84px 0}
+.sub{font-size:18px}
+.boton--pino:hover{background:var(--bosque-osc)}
+.boton--claro{background:var(--salvia);color:var(--bosque-osc)}
+.boton--claro:hover{background:#fff}
+.camino{background:var(--marfil);border:0;border-top:3px solid var(--laton);border-radius:0;padding:32px}
+.camino:hover{background:var(--salvia)}
+.camino .num{font-size:28px;color:#876a43}
+.camino h3,.plan h3,.estudio h4,.yt p b{font-weight:700;color:var(--marino)}
+.camino p{font-size:16px}
+.testi,.quiz,.yt{border-radius:0}
+.testi q{font-family:Georgia,serif}
+.video-caja video{border-radius:0}
+.diagnostico{background:#f3f6f5}
+.quiz{border:0;border-top:4px solid var(--marino);box-shadow:0 14px 34px rgba(20,45,58,.13)}
+.progreso{background:var(--linea)}
+.pregunta-q,.resultado h3{font-weight:700;letter-spacing:-.025em;color:var(--marino)}
+.opcion{background:#fff;border:1px solid #bccac3;border-radius:3px;color:var(--tinta)}
+.opcion:hover,.opcion:focus-visible{background:var(--salvia)}
+.resultado .extra{background:var(--salvia)}
+.plan{background:#fff;border-radius:0;border-top:4px solid var(--marino)}
+.plan--destacado{border:1px solid var(--linea);border-top:4px solid var(--laton);box-shadow:0 14px 34px rgba(20,45,58,.13)}
+.plan--destacado::before{background:var(--laton-texto);border-radius:3px;font-size:13px;letter-spacing:0;text-transform:none}
+.plan .para{color:var(--laton-texto)}
+.plan .costo{font-weight:700;letter-spacing:-.035em;color:var(--marino)}
+.plan .costo small{font-weight:400;letter-spacing:0}
+.sus-pasos div{border:0;border-top:2px solid var(--laton);border-radius:0;background:#f3f6f5}
+.sus-pasos span{border-radius:3px}
+.habitos{background:var(--marino);border-radius:0;padding:44px 40px}
+.habitos li b{color:var(--arena)}
+.ciencia{background:var(--marfil)}
+.explica .formula{background:#fff;border-radius:0}
+.estudio{background:#fff;border-radius:0;border-left-color:var(--laton)}
+#aprende{background:#fff!important}
+.negocio-mini{background:var(--marino);padding:56px 0}
+.negocio-mini h2{font-weight:700}
+.negocio-mini p{color:#d4e0e0}
+.negocio-mini small{font-size:13px;opacity:.85}
+#preguntas{background:#f3f6f5}
+details{background:#fff;border-radius:3px}
+summary{color:var(--marino)}
+.cierre{background:var(--bosque-osc)}
+.cierre .titulo-seccion{max-width:none}
+.pie{background:#102631;color:#b9c9cb}
+.wa-fijo{background:none}
+.wa-fijo .boton{border-radius:3px}
+@media(max-width:1140px){.menu{display:flex;position:static;flex-direction:row;padding:0;background:none;border:0}}
+@media(max-width:900px){
+  .portada .envoltura{grid-template-columns:1fr;min-height:0}
+  .portada .envoltura>div:first-child{padding:44px 24px}
+  .cifras{padding:40px 24px}
+  section{padding:58px 0}
+  .habitos{padding:32px 24px}
+}
+@media(max-width:560px){.portada .boton{width:100%}}
+.habitos h3{font-weight:700}
+#quiz-cuerpo h3{font-weight:700;font-size:30px;margin:6px 0 10px;color:var(--marino)}
+#quiz-cuerpo .precio{font-size:15px;color:var(--tinta-suave);margin-bottom:16px}
+#quiz-cuerpo .extra{background:var(--salvia);padding:14px 16px;font-size:15px;margin:14px 0 20px}
 </style>
 
 <!-- Meta Pixel -->
