@@ -659,11 +659,12 @@ h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
 .emp-cifras span{display:block;margin-top:8px;color:var(--tinta-suave);opacity:1}
 
 /* logotipos */
-.emp-clientes{background:#fff;padding:36px 0 44px}
-.emp-clientes p{font-size:15px;letter-spacing:.01em;text-transform:none;margin-bottom:22px}
-.emp-clientes .logos{grid-template-columns:repeat(9,minmax(0,1fr));gap:14px}
-.emp-clientes .logos li,.emp-clientes .logos .alto{height:74px;padding:7px;border:0;border-radius:3px}
-.emp-clientes .logos img,.emp-clientes .logos .alto img{max-height:60px}
+.emp-clientes{background:#fff;padding:38px 0 45px}
+.emp-clientes p{font-size:15px;letter-spacing:.02em;text-transform:none;margin-bottom:24px}
+.emp-clientes .logos{grid-template-columns:repeat(9,minmax(0,1fr));gap:21px;align-items:center}
+.emp-clientes .logos li,.emp-clientes .logos .alto{height:49px;padding:0;border:0;border-radius:0;background:none}
+.emp-clientes .logos img,.emp-clientes .logos .alto img{width:100%;height:100%;max-height:none;object-fit:contain}
+.emp-clientes .logos li:last-child{grid-column:auto}
 
 /* secciones */
 .emp-sec{padding:88px 0}
@@ -767,8 +768,7 @@ h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
   .emp-portada{grid-template-columns:1fr;min-height:0}
   .emp-texto{padding:44px 24px}
   .emp-foto{height:420px}
-  .emp-clientes .logos{grid-template-columns:repeat(5,minmax(0,1fr))}
-  .emp-clientes .logos li:last-child{grid-column:auto}
+  .emp-clientes .logos{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 16px}
   .comp-cab{grid-template-columns:1fr;gap:20px}
 }
 @media(max-width:820px){
@@ -790,7 +790,8 @@ h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
 @media(max-width:560px){
   .emp-foto{height:360px}
   .emp-acciones .boton{width:100%;justify-content:center;text-align:center}
-  .emp-clientes .logos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .emp-clientes .logos{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 15px}
+  .emp-clientes .logos li,.emp-clientes .logos .alto{height:42px}
   .metodo{gap:20px}
   .progs{padding:0 20px}
   .prog{display:block}
@@ -873,11 +874,11 @@ fbq('track','PageView');
       <li><img src="fotos/clientes/almer.png" alt="ALMER" width="340" height="112" loading="lazy"></li>
       <li><img src="fotos/clientes/etn.png" alt="ETN" width="340" height="98" loading="lazy"></li>
       <li class="alto"><img src="fotos/clientes/century21-si-now.png" alt="Century 21 Si Now" width="239" height="200" loading="lazy"></li>
-      <li style="background:#013a71"><img src="fotos/clientes/denker.png" alt="Grupo Denker" width="340" height="89" loading="lazy"></li>
-      <li class="alto" style="background:#0a6ec3"><img src="fotos/clientes/virgo.png" alt="Grupo Virgo" width="235" height="200" loading="lazy"></li>
+      <li><img src="fotos/clientes/denker.png" alt="Grupo Denker" width="340" height="89" loading="lazy"></li>
+      <li class="alto"><img src="fotos/clientes/virgo.png" alt="Grupo Virgo" width="235" height="200" loading="lazy"></li>
       <li class="alto"><img src="fotos/clientes/viparmex.png" alt="Viparmex" width="281" height="200" loading="lazy"></li>
-      <li class="alto" style="background:#4bad32"><img src="fotos/clientes/farmacias-dg.png" alt="Farmacias DG" width="184" height="200" loading="lazy"></li>
-      <li class="alto" style="background:#292d30"><img src="fotos/clientes/birlos-internacionales.png" alt="Birlos Internacionales" width="249" height="200" loading="lazy"></li>
+      <li class="alto"><img src="fotos/clientes/farmacias-dg.png" alt="Farmacias DG" width="184" height="200" loading="lazy"></li>
+      <li class="alto"><img src="fotos/clientes/birlos-internacionales.png" alt="Birlos Internacionales" width="249" height="200" loading="lazy"></li>
     </ul>
   </div>
 </section>
