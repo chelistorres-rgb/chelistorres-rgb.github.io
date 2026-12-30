@@ -5,25 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>Tu Diagnóstico Organizacional Completo · Chelis Torres</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    PALETA Y TIPOGRAFÍA — cambia un color aquí y cambia en toda la página
    ============================================================ */
 :root{
-  --niebla:#E6E9E3;      /* fondo general */
-  --bruma:#F7F8F5;       /* tarjetas */
-  --tinta:#17231F;       /* texto principal */
-  --tinta-suave:#4C5B55; /* texto secundario */
-  --pino:#2A5347;        /* color de marca, secciones oscuras */
-  --laton:#A97430;       /* acento, se usa poco a propósito */
-  --wa:#128C4A;          /* verde de WhatsApp */
-  --linea:#C9CFC5;
+  --niebla:#ffffff;      /* fondo general */
+  --bruma:#f6f4ee;       /* tarjetas */
+  --tinta:#203039;       /* texto principal */
+  --tinta-suave:#516067; /* texto secundario */
+  --pino:#245f53;        /* color de marca, secciones oscuras */
+  --laton:#ab8b59;       /* acento, se usa poco a propósito */
+  --wa:#245f53;          /* verde de WhatsApp */
+  --linea:#d9dfdc;
 
-  --display:'Spectral', Georgia, serif;
-  --texto:'Karla', system-ui, -apple-system, sans-serif;
+  --display:Arial,'Helvetica Neue',Helvetica,sans-serif;
+  --texto:Arial,'Helvetica Neue',Helvetica,sans-serif;
 
   --ancho:1120px;
 }
@@ -402,6 +399,38 @@ form .boton{width:100%;justify-content:center}
 .acc-pasos span{color:var(--tinta-suave);font-size:15.5px}
 .acc .boton{margin:6px 0 10px}
 .acc .nota{font-size:13.5px;color:var(--tinta-suave);margin-top:22px;border-top:1px solid var(--linea);padding-top:16px}
+
+/* ============================================================
+   DISEÑO EJECUTIVO (dic 2026): azul marino, verde bosque, marfil y bronce.
+   Va al final porque ajusta las reglas de arriba.
+   ============================================================ */
+:root{--marino:#142d3a;--bosque-osc:#19483f;--marfil:#f6f4ee;--arena:#dcc6a5;--salvia:#e4eee8}
+body{font-size:16px;line-height:1.6}
+html{scroll-padding-top:96px}
+.envoltura{max-width:1288px}
+h1,h2,h3,h4,.titulo-seccion{letter-spacing:-.025em}
+.etiqueta{font-size:13px;letter-spacing:.04em;text-transform:none;color:var(--pino)}
+.titulo-seccion,.cotiza h2{font-weight:700;font-size:clamp(30px,3.2vw,46px);line-height:1.13;letter-spacing:-.036em;color:var(--marino);margin:12px 0 16px}
+.emp-sec .titulo-seccion{max-width:22ch}
+.bajada{font-size:18px;max-width:62ch}
+.boton{font-size:15px;padding:14px 22px;border-radius:3px;line-height:1.35;border:1px solid transparent}
+.boton:hover{transform:none}
+.boton--wa:hover,.boton--curso:hover{background:var(--bosque-osc)}
+.boton--linea{border:1px solid var(--pino)}
+.boton--linea:hover{color:#fff}
+
+/* gracias por tu pago */
+.acc{background:var(--marino);padding:48px 0 72px}
+.acc .envoltura{max-width:820px}
+.acc-logo{display:block;background:#fff;border-bottom:1px solid var(--linea);padding:20px}
+.acc-logo img{margin:0 auto}
+.acc-caja{border:0;border-radius:0;padding:44px 46px}
+.acc h1{font-weight:700;font-size:clamp(29px,4vw,42px);line-height:1.1;letter-spacing:-.036em;color:var(--marino);margin:16px 0 14px}
+.acc .ok{background:var(--salvia);color:var(--bosque-osc);border-radius:3px}
+.acc-pasos li::before{border-radius:3px;font-size:18px;font-weight:700}
+.acc-pasos b{color:var(--marino)}
+.acc .nota a{color:var(--bosque-osc);font-weight:700}
+@media(max-width:560px){.acc{padding:24px 0 48px}.acc-caja{padding:30px 22px}.acc-pasos li{padding-left:52px}}
 </style>
 <!-- Píxel de Meta (Píxel de Jose Luis Torres) -->
 <script>
